@@ -1,7 +1,7 @@
 {
   "meta": {
-    "last_updated": "2026-12-10 11:58:08",
-    "last_updated_utc": "2026-12-10 11:58:08 UTC",
+    "last_updated": "2026-12-11 12:43:30",
+    "last_updated_utc": "2026-12-11 12:43:30 UTC",
     "total_sources_collected": 677,
     "collector": "RPA Global News Collector v1.0",
     "ai_model": "Zhipu GLM-4.5-Flash"
@@ -12,35 +12,35 @@
         "company": "Figure AI",
         "title": "Figure 03人形机器人实现工厂量产部署",
         "summary": "Figure AI宣布其第三代人形机器人Figure 03已在宝马工厂完成首批部署，实现产线物料搬运与质量检测自动化任务。",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "产品发布"
       },
       {
         "company": "Tesla",
         "title": "Optimus机器人在工厂内实现自主导航与操作",
         "summary": "特斯拉展示了Optimus机器人在超级工厂内自主导航、搬运电池组并执行精密组装任务的最新视频。",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "产品发布"
       },
       {
         "company": "Unitree",
         "title": "宇树科技发布G1 Pro消费级人形机器人",
         "summary": "宇树科技推出G1 Pro人形机器人，配备灵巧手和AI视觉系统，瞄准教育与服务市场。",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "产品发布"
       },
       {
         "company": "Boston Dynamics",
         "title": "Atlas电驱版完成工厂测试并与丰田达成合作",
         "summary": "波士顿动力全新电动版Atlas机器人在丰田工厂完成测试，双方签署战略合作协议。",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "战略合作"
       },
       {
         "company": "Agility Robotics",
         "title": "Digit机器人在亚马逊仓库完成百万次拣选",
         "summary": "Agility Robotics的Digit双足机器人在亚马逊物流中心累计完成超过100万次商品拣选任务。",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "市场扩张"
       }
     ],
@@ -52,7 +52,7 @@
         "valuation": "26亿美元",
         "investors": "微软、OpenAI、NVIDIA、贝佐斯",
         "summary": "Figure AI完成6.75亿美元B轮融资，估值达26亿美元。",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "company": "Skild AI",
@@ -61,7 +61,7 @@
         "valuation": "10亿美元",
         "investors": "Lightspeed、Coatue、亚马逊",
         "summary": "Skild AI完成A轮融资，跻身独角兽行列。",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "company": "Physical Intelligence",
@@ -70,7 +70,7 @@
         "valuation": "4亿美元",
         "investors": "Khosla Ventures、Lux Capital",
         "summary": "Physical Intelligence完成7000万美元种子轮融资。",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "company": "1X Technologies",
@@ -79,7 +79,7 @@
         "valuation": "10亿美元",
         "investors": "OpenAI、EQT Ventures",
         "summary": "1X Technologies完成B轮融资，推进NEO家庭机器人研发。",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "company": "Apptronik",
@@ -88,7 +88,7 @@
         "valuation": "16亿美元",
         "investors": "B Capital、Google Ventures",
         "summary": "Apptronik完成A轮融资，加速Apollo机器人商业化。",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ],
     "tech": [
@@ -97,35 +97,35 @@
         "summary": "NVIDIA推出Project GR00T，专为人形机器人设计的通用基础模型。",
         "company": "NVIDIA",
         "significance": "首个面向人形机器人的通用基础模型",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "Figure AI展示端到端视觉-语言-动作模型",
         "summary": "Figure AI展示了其自研的VLA模型，可直接从摄像头输入生成关节控制指令。",
         "company": "Figure AI",
         "significance": "端到端学习突破，简化机器人控制流水线",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "Google DeepMind发布RT-2大规模机器人模型",
         "summary": "RT-2模型将视觉-语言模型与机器人控制结合，实现跨任务泛化能力。",
         "company": "Google DeepMind",
         "significance": "视觉-语言-动作统一架构",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "Stanford推出Mobile ALOHA低成本遥操作平台",
         "summary": "斯坦福发布Mobile ALOHA系统，以3.2万美元成本实现双臂移动操作。",
         "company": "Stanford University",
         "significance": "大幅降低具身智能研究成本",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "波士顿动力Atlas实现全身动态平衡控制突破",
         "summary": "新版电动Atlas采用强化学习训练的全身控制器，可在不规则地形上跑步跳跃。",
         "company": "Boston Dynamics",
         "significance": "强化学习在人形机器人全身控制中的里程碑应用",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ],
     "voices": [
@@ -134,35 +134,35 @@
         "title": "CEO, Tesla",
         "quote": "人形机器人将是有史以来最大的产品，远超汽车业务。",
         "context": "在特斯拉股东大会上讨论Optimus机器人战略",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "name": "Jensen Huang",
         "title": "CEO, NVIDIA",
         "quote": "物理AI的ChatGPT时刻即将到来。我们正在构建从芯片到模型的全栈基础设施。",
         "context": "在GTC 2026主题演讲中发布Project GR00T",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "name": "Brett Adcock",
         "title": "CEO, Figure AI",
         "quote": "我们的目标是在未来十年内将数十亿台人形机器人部署到全球工厂和家庭中。",
         "context": "在Figure AI B轮融资发布会上",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "name": "Sam Altman",
         "title": "CEO, OpenAI",
         "quote": "物理AI是AGI的最后一块拼图。当智能能够操控物理世界时，我们将真正看到AGI的完整形态。",
         "context": "在达沃斯世界经济论坛讨论AI未来",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "name": "Demis Hassabis",
         "title": "CEO, Google DeepMind",
         "quote": "具身智能是通向AGI的关键路径之一。机器人需要在真实世界中学习才能获得真正的常识理解能力。",
         "context": "在DeepMind robotics研讨会上",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ]
   },
@@ -172,35 +172,35 @@
         "company": "Figure AI",
         "title": "Figure 03 Humanoid Robot Deployed in Factory Mass Production",
         "summary": "Figure AI announced its Figure 03 humanoid robot has been deployed in BMW factories, performing material handling and quality inspection tasks.",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "Product Launch"
       },
       {
         "company": "Tesla",
         "title": "Optimus Robot Achieves Autonomous Navigation in Factory",
         "summary": "Tesla showcased Optimus robots autonomously navigating and performing precision assembly in the Gigafactory.",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "Product Launch"
       },
       {
         "company": "Unitree",
         "title": "Unitree Releases G1 Pro Consumer Humanoid Robot",
         "summary": "Unitree launched the G1 Pro humanoid robot with dexterous hands and AI vision system.",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "Product Launch"
       },
       {
         "company": "Boston Dynamics",
         "title": "Electric Atlas Completes Factory Testing, Partners with Toyota",
         "summary": "Boston Dynamics' new electric Atlas completed testing at Toyota factories. Strategic partnership signed.",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "Partnership"
       },
       {
         "company": "Agility Robotics",
         "title": "Digit Robot Completes One Million Picks at Amazon",
         "summary": "Agility Robotics' Digit robot completed over 1 million product picks at Amazon fulfillment centers.",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "tag": "Market Expansion"
       }
     ],
@@ -212,7 +212,7 @@
         "valuation": "$2.6B",
         "investors": "Microsoft, OpenAI, NVIDIA, Bezos",
         "summary": "Figure AI completed $675M Series B at $2.6B valuation.",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "company": "Skild AI",
@@ -221,7 +221,7 @@
         "valuation": "$1B",
         "investors": "Lightspeed, Coatue, Amazon",
         "summary": "Skild AI completed Series A, reaching unicorn status.",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "company": "Physical Intelligence",
@@ -230,7 +230,7 @@
         "valuation": "$400M",
         "investors": "Khosla Ventures, Lux Capital",
         "summary": "Physical Intelligence completed $70M seed funding.",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "company": "1X Technologies",
@@ -239,7 +239,7 @@
         "valuation": "$1B",
         "investors": "OpenAI, EQT Ventures",
         "summary": "1X Technologies completed Series B to advance NEO robot.",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "company": "Apptronik",
@@ -248,7 +248,7 @@
         "valuation": "$1.6B",
         "investors": "B Capital, Google Ventures",
         "summary": "Apptronik completed Series A to accelerate Apollo robot deployment.",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ],
     "tech": [
@@ -257,35 +257,35 @@
         "summary": "NVIDIA launched Project GR00T, a general foundation model designed for humanoid robots.",
         "company": "NVIDIA",
         "significance": "First general foundation model for humanoid robots",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "Figure AI Demonstrates End-to-End Vision-Language-Action Model",
         "summary": "Figure AI demonstrated its VLA model generating joint control commands directly from camera input.",
         "company": "Figure AI",
         "significance": "End-to-end learning breakthrough",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "Google DeepMind Releases RT-2 Large-Scale Robot Model",
         "summary": "RT-2 combines vision-language models with robot control for cross-task generalization.",
         "company": "Google DeepMind",
         "significance": "Unified vision-language-action architecture",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "Stanford Releases Mobile ALOHA Low-Cost Teleoperation Platform",
         "summary": "Stanford released Mobile ALOHA at $32K cost for dual-arm mobile manipulation.",
         "company": "Stanford University",
         "significance": "Dramatically reducing embodied intelligence research costs",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "Boston Dynamics Atlas Achieves Full-Body Dynamic Balance Control",
         "summary": "New electric Atlas uses RL-trained whole-body controller for running and jumping on uneven terrain.",
         "company": "Boston Dynamics",
         "significance": "Milestone in RL application for humanoid control",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ],
     "voices": [
@@ -294,61 +294,53 @@
         "title": "CEO, Tesla",
         "quote": "Humanoid robots will be the biggest product ever, far exceeding the car business.",
         "context": "Discussing Optimus at Tesla shareholder meeting",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "name": "Jensen Huang",
         "title": "CEO, NVIDIA",
         "quote": "The ChatGPT moment for Physical AI is coming. We are building full-stack infrastructure.",
         "context": "Launching Project GR00T at GTC 2026 keynote",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "name": "Brett Adcock",
         "title": "CEO, Figure AI",
         "quote": "Our goal is to deploy billions of humanoid robots in factories and homes worldwide.",
         "context": "At Figure AI Series B funding announcement",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "name": "Sam Altman",
         "title": "CEO, OpenAI",
         "quote": "Physical AI is the last piece of the AGI puzzle.",
         "context": "Discussing AI future at Davos World Economic Forum",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "name": "Demis Hassabis",
         "title": "CEO, Google DeepMind",
         "quote": "Embodied intelligence is one of the key paths to AGI.",
         "context": "At DeepMind robotics symposium",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ]
   },
   "raw_articles": [
     {
-      "title": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race - South China Morning Post",
-      "summary": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms raceSouth China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEZ1eVNXaDhYdF9rQ2llMUtFa0RJZi0zRzhuVW1aUWtXcEowcG9WRUpSZGRfS1NEM0tCdDFoamtzWE9qZUFqU1pEZlJwd1NRNTF2RUs4MGlhaEhxQ2FQVG05emRMdTlvNEF0NEY3bVVNTEp3Wjk2VTM3YUxsNHNGTWRNN2RlWm1OczRmbDFNVHg2TWQwZWFTaHpaSmN2eDVWaXNMbHI3R3lLN1g1aFp0ZGRxMEd5Nm56cVdGMXk3SmtRcF85Nk9OdmFOa9IBywFBVV95cUxOQTFwcFJxZG9OcWFPNTNXYnRnM19NYV9ZVkZPTERwNUZDd2s2YWNUVFVFOUlpd3JMYzRudVR4dmJPdWZ4ZGZ6eERUUDNyNmU5WV8weVVqWWo1anBiZ3FnNFdLN2w3bGV4NU9weFVtRUl0Y2hxNFNqc050R1RueFdJWm5MYkllQjlUbDBrQWJsZXgtMDRmSzFObjRIcUg5WUdBNFBIU0czc3JNSFk0cF84a25zSEk5aFE5ZzRYZGFSVlM0MHRCcE5ITnY4OA?oc=5",
-      "date": "2026-12-10",
-      "source": "South China Morning Post",
+      "title": "Physical AI Will Break the Robotics Automation Ceiling in 2027 - Design News",
+      "summary": "Physical AI Will Break the Robotics Automation Ceiling in 2027Design News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmRDVEkwdlFQV2VRSTlmZ0M2a0lVOFdQaUNZS0dEWlhwdmxPVV9QMGhnVVVfNkVKU1IxZnBDRFhLdWJPOEEydnR5YzVkMTRqV3BVbG4zM1JManRoY1c5dUVQc2VyRldMdFdxUmpoVmZTZnk0NXRsWUhTY0MzczB1V0pONTlRTWptbTJrbV9jOFdOOUFWX19zWE0wQU9fVU44N0E?oc=5",
+      "date": "2026-12-11",
+      "source": "Design News",
       "category": "google_news"
     },
     {
-      "title": "Physical AI has an infrastructure problem - Fierce Network",
-      "summary": "Physical AI has an infrastructure problemFierce Network",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzBiOVZGYzhkUno4SmFaeGp1MEJQUWJGT09BdS1veGRSU3FmWndxa0tmM2VoYl9jVDBlUmVYMnJXSzdxWkJFZFhhOWVRcC0yVktmSlNmdENZSC10QjE0YXp6VFZnMXpJQ1RwcmpQejJJd05NZUxSMVB6RlkyNUltc29PcDk?oc=5",
-      "date": "2026-12-09",
-      "source": "Fierce Network",
-      "category": "google_news"
-    },
-    {
-      "title": "KOID HUB Now Open in SoHo, NYC: Where Humans Meet Robots - KraneShares",
-      "summary": "KOID HUB Now Open in SoHo, NYC: Where Humans Meet RobotsKraneShares",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWFxdzhzakg0aTQ5UUhZaEdqM1EzYkVlazZmZTF5Y0E0UG4tRU81ZHlqSWZHWVRqeXlrTmZzUzJnb0tjWVpvbHBGSkpxMlhnektxOXhGcVpfRmlKa1JlR29WT2RQbkhyeG4yLWxLV190dWV0QXVaR2kwRmxYX3diUVlMdXlRZw?oc=5",
-      "date": "2026-12-09",
-      "source": "KraneShares",
+      "title": "Xpeng opens Hong Kong R&D centre to drive physical AI push - Automotive World",
+      "summary": "Xpeng opens Hong Kong R&D centre to drive physical AI pushAutomotive World",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVFR6WDg0eF9jejc5ZjZzUDlVdGVMTEJFRUoxU1dQaERnd2IyUVBmRUM0eTBhSUNJR1QydDV4QjhhMU85VlNXakZZcy1idnlNVGpycXlCeDZkY2ZLNUMwbWlVZjg3WUZ4Q2gtUWR4SnYzYXd6a3JzaHdLM0F1c0FUcUR4TVVOUlFieG1lNEhpUENUckV6UDFEMGR1VQ?oc=5",
+      "date": "2026-12-11",
+      "source": "Automotive World",
       "category": "google_news"
     },
     {
@@ -360,11 +352,11 @@
       "category": "google_news"
     },
     {
-      "title": "Let’s Get Physical (AI) with Humanoid Robotics - EE Times",
-      "summary": "Let’s Get Physical (AI) with Humanoid RoboticsEE Times",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QY0xLQmRrb3E0MTBpY2NQUEFRSksxRkx2MGZnWDJDNE5CdHpPdFdFOTFScFNkUEVrcFpFaXBFQkJYSVFUemh1SUVGdnlZOVdoZk9oZ0JnV0FDVWtodzhtS3UwUHZGZmFUVm9oU0E2NTE3czZKcjc4?oc=5",
-      "date": "2026-12-03",
-      "source": "EE Times",
+      "title": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms race - South China Morning Post",
+      "summary": "US lawmakers, experts warn China holds lead in ‘physical AI’ robotics arms raceSouth China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEZ1eVNXaDhYdF9rQ2llMUtFa0RJZi0zRzhuVW1aUWtXcEowcG9WRUpSZGRfS1NEM0tCdDFoamtzWE9qZUFqU1pEZlJwd1NRNTF2RUs4MGlhaEhxQ2FQVG05emRMdTlvNEF0NEY3bVVNTEp3Wjk2VTM3YUxsNHNGTWRNN2RlWm1OczRmbDFNVHg2TWQwZWFTaHpaSmN2eDVWaXNMbHI3R3lLN1g1aFp0ZGRxMEd5Nm56cVdGMXk3SmtRcF85Nk9OdmFOa9IBywFBVV95cUxOQTFwcFJxZG9OcWFPNTNXYnRnM19NYV9ZVkZPTERwNUZDd2s2YWNUVFVFOUlpd3JMYzRudVR4dmJPdWZ4ZGZ6eERUUDNyNmU5WV8weVVqWWo1anBiZ3FnNFdLN2w3bGV4NU9weFVtRUl0Y2hxNFNqc050R1RueFdJWm5MYkllQjlUbDBrQWJsZXgtMDRmSzFObjRIcUg5WUdBNFBIU0czc3JNSFk0cF84a25zSEk5aFE5ZzRYZGFSVlM0MHRCcE5ITnY4OA?oc=5",
+      "date": "2026-12-10",
+      "source": "South China Morning Post",
       "category": "google_news"
     },
     {
@@ -376,43 +368,19 @@
       "category": "google_news"
     },
     {
-      "title": "Zeroth Launches $4,000 Bridge Humanoid Robot for Physical AI Developers (Video) - Thomasnet",
-      "summary": "Zeroth Launches $4,000 Bridge Humanoid Robot for Physical AI Developers (Video)Thomasnet",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vUXN1VFBEZTJrRGRxenFydDU4WEdoY0hyenEtOWUwZ1VHOWlqb2tsQ0lCdGlfUmdYdnRjM2o2bExnbGxrRXYxejFlbEpLRTl0NU01c1F1TmhoOFhYVkdyYjhlcXAwazRrWUpXOUwtYW9JQQ?oc=5",
-      "date": "2026-12-07",
-      "source": "Thomasnet",
-      "category": "google_news"
-    },
-    {
-      "title": "Sensors Converge 2027 Opens Registration, Expands Focus on Physical AI and Intelligent Systems - Fierce Sensors",
-      "summary": "Sensors Converge 2027 Opens Registration, Expands Focus on Physical AI and Intelligent SystemsFierce Sensors",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUXh1Mjl3U2dXRUh0bTk4eUVpdFVHNVR4ZEJtbFdnWUJCT1ROVVNtdVBpcHVHOGk1OVpzNVhvbG5iaDVKdUV1OUF3WEtnaVBYbV90ZE9HRGViVW5Ia19PUjhYZmRlSzBETVYwc2pTRWliQjM2OTNjNjVDLXZORlhGdW1pQ0Z1cUVIQzFPM3hNQkdFQjZ6NWQzY3B3RURGTTJ5UExXbTJEUnBCNVE0eHU3Tkt0VUlqUnljdEZFWnE3cTI?oc=5",
+      "title": "Physical AI has an infrastructure problem - Fierce Network",
+      "summary": "Physical AI has an infrastructure problemFierce Network",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzBiOVZGYzhkUno4SmFaeGp1MEJQUWJGT09BdS1veGRSU3FmWndxa0tmM2VoYl9jVDBlUmVYMnJXSzdxWkJFZFhhOWVRcC0yVktmSlNmdENZSC10QjE0YXp6VFZnMXpJQ1RwcmpQejJJd05NZUxSMVB6RlkyNUltc29PcDk?oc=5",
       "date": "2026-12-09",
-      "source": "Fierce Sensors",
+      "source": "Fierce Network",
       "category": "google_news"
     },
     {
-      "title": "Japan’s Enactic, Nichii Gakkan Partner to Develop Humanoid Robot for Elder Care - AI Insider",
-      "summary": "Japan’s Enactic, Nichii Gakkan Partner to Develop Humanoid Robot for Elder CareAI Insider",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEI1ZjJudmkzLVpRTENhSklwNHBmeEEySkRFSTdXZUlQRUtlZHRnY0dPbzNNZ1lSa1k3TlVGQzlhd21KZHJTcFBYQmhQLU9QUTlkOFViam9mUkR0dHViZEZ5Y0hvOXBYZmh3OWozMFhtSnRSd3k3c0hOenlzdDZ0d1NKc1FSRXBJRkFZTmU3cnY5c0V2RHR1NVdjcUNHMmNWcjVyNzVMTDNwYy1TcFV4d3Q0dDZiQQ?oc=5",
-      "date": "2026-12-09",
-      "source": "AI Insider",
-      "category": "google_news"
-    },
-    {
-      "title": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It. - Barchart.com",
-      "summary": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNURtWEFjaUY2dF81LU9KQVpOYVdXRURZQlZpZ0FMbC13eE5DNmZiUVIwN1l3T0ZvaTVwNnV4NExNTTl5S1dUdzZmWjFfUnQtNTlleE5hM2xGdlpOeFZoVHZzbm9weV9oVTVDNmxYTXhSR21MUmsyc3BaTmg0NDV6YUNJWmxkbkpKYmI1cU1PdXAxSFh6YzlyLUlVR3RIc3FJX2kwRVhwNklQS2NsN2RfdVFhN0JwOWY2WElIT0NlS3VsemxyVVhjSjVNZzA4Zm5VU2VOTF93cTVONFlaUUNWSVlMQ09iM0Rla2ROcVc5ZkpRM0dRZlZoZVZ2bw?oc=5",
-      "date": "2026-12-06",
-      "source": "Barchart.com",
-      "category": "google_news"
-    },
-    {
-      "title": "Safety standards remain hurdle for humanoid robot adoption beyond factories, says NXP - digitimes",
-      "summary": "Safety standards remain hurdle for humanoid robot adoption beyond factories, says NXPdigitimes",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMG15eEROUXAyZnVoNEZaaHNLUDlPa0xSa25ab1F4cndCcnN3SlJoZU93WEJKSEsyRk4tS1oyVTNGQTNtOFFacTdZd1AwdFZKalJ4LUxySmZDcG51a0hzSEtoblJsSzRkalpOdHBwVHpEMUdHVVlWNTJSWXBpRWIyanAteWQ?oc=5",
+      "title": "Noble Machines Introduces Latest Moby Humanoid Robot, Secures New Investment - AI Insider",
+      "summary": "Noble Machines Introduces Latest Moby Humanoid Robot, Secures New InvestmentAI Insider",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUJXQm4xZGVXdVczSTk3OXBpNnJXWFA1SmwxTm5DQmVsTW0ycTJSZnFBckx4bEZMV0tlLWNrNm9zcy1iNmt1UUZLXzdFTzZuX2RIMjNlWWRkOGdJN3ZfZmdoLU10ekNlN2ItTjBFdlFHa3VKcVZiZ3VndC1TNXN2cG9lZjRKYm9fLVdMb2NnbElVaWtURDFfYmtwX1lVU29HLVhka3NfYnYyazN4LVEzUGs2dw?oc=5",
       "date": "2026-12-10",
-      "source": "digitimes",
+      "source": "AI Insider",
       "category": "google_news"
     },
     {
@@ -424,11 +392,43 @@
       "category": "google_news"
     },
     {
-      "title": "Chinese suppliers have cut robotic hand costs from $7,400 to around $1,000 - TechRadar",
-      "summary": "Chinese suppliers have cut robotic hand costs from $7,400 to around $1,000TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUy1ybVlIVmNyWVlCNDNxTW5fUl9zTERUUU1NRHlvdFN6UnR2ZUdFSmNpWkZ5eGp0LXdIcHBpNTVRYTZ2YXZ3YllfM2J1UXpQTlRCV2VYbEktVTBROHNtUDItazVpVC1CR3B5eExVWUtNTW9TeEliT3huVjAyLUc3akZHdXluR0loRkN5M094U3BUUngtYzNFSVFHQ21HRDY3WUZJOTNIMjUwek9IbllaTmF3amxpRFM3b1NJNk1GWDJLaGxYXzRKY1RGbUFGT2d1Z09Pc1h5b2RIV1g0VG56M3NPV0FuQXloQVdOTnFVbWdkblhqVG4yZkN3TFRhM2lfYnBPNEpPQ1hYckhFZmNFLVdfQXNYUE03?oc=5",
-      "date": "2026-12-09",
-      "source": "TechRadar",
+      "title": "Zeroth Launches $4,000 Bridge Humanoid Robot for Physical AI Developers (Video) - Thomasnet",
+      "summary": "Zeroth Launches $4,000 Bridge Humanoid Robot for Physical AI Developers (Video)Thomasnet",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vUXN1VFBEZTJrRGRxenFydDU4WEdoY0hyenEtOWUwZ1VHOWlqb2tsQ0lCdGlfUmdYdnRjM2o2bExnbGxrRXYxejFlbEpLRTl0NU01c1F1TmhoOFhYVkdyYjhlcXAwazRrWUpXOUwtYW9JQQ?oc=5",
+      "date": "2026-12-07",
+      "source": "Thomasnet",
+      "category": "google_news"
+    },
+    {
+      "title": "Let’s Get Physical (AI) with Humanoid Robotics - EE Times",
+      "summary": "Let’s Get Physical (AI) with Humanoid RoboticsEE Times",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QY0xLQmRrb3E0MTBpY2NQUEFRSksxRkx2MGZnWDJDNE5CdHpPdFdFOTFScFNkUEVrcFpFaXBFQkJYSVFUemh1SUVGdnlZOVdoZk9oZ0JnV0FDVWtodzhtS3UwUHZGZmFUVm9oU0E2NTE3czZKcjc4?oc=5",
+      "date": "2026-12-03",
+      "source": "EE Times",
+      "category": "google_news"
+    },
+    {
+      "title": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It. - Barchart.com",
+      "summary": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNURtWEFjaUY2dF81LU9KQVpOYVdXRURZQlZpZ0FMbC13eE5DNmZiUVIwN1l3T0ZvaTVwNnV4NExNTTl5S1dUdzZmWjFfUnQtNTlleE5hM2xGdlpOeFZoVHZzbm9weV9oVTVDNmxYTXhSR21MUmsyc3BaTmg0NDV6YUNJWmxkbkpKYmI1cU1PdXAxSFh6YzlyLUlVR3RIc3FJX2kwRVhwNklQS2NsN2RfdVFhN0JwOWY2WElIT0NlS3VsemxyVVhjSjVNZzA4Zm5VU2VOTF93cTVONFlaUUNWSVlMQ09iM0Rla2ROcVc5ZkpRM0dRZlZoZVZ2bw?oc=5",
+      "date": "2026-12-06",
+      "source": "Barchart.com",
+      "category": "google_news"
+    },
+    {
+      "title": "China leads global humanoid robot production, experts warn - UkrMedia News",
+      "summary": "China leads global humanoid robot production, experts warnUkrMedia News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWZWeVpuSWRMMEh4YlJlQUJmSXNzU2hSRm93OUVwbTd3eUtScl90SGttdi1RZXpveHo4WUtQMVpKSE96eUxwYThadHJYaHlEcU5mbTJnbzJ4MXFHcWF5NTUyY0tLNXFKTWdXMFEySVRXNjFfMU9FMGtLbHZTeDZqcnVpaTJaMmxmMWc?oc=5",
+      "date": "2026-12-10",
+      "source": "UkrMedia News",
+      "category": "google_news"
+    },
+    {
+      "title": "From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026 - eeNews Europe",
+      "summary": "From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026eeNews Europe",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VOTUtbkR5T0syYkgtUnhmYmVCd3ZMREFMRVBoWVJhUkhwck5TdEV0S3JNRjFTd3ZEQ0cxOGh2ZW9QWGhBV2FMVDZKcF9hQmpiZldwejBaem5mZF9abjM2VktjNkZJSHdsSzJCVFhB?oc=5",
+      "date": "2026-12-11",
+      "source": "eeNews Europe",
       "category": "google_news"
     },
     {
@@ -440,27 +440,19 @@
       "category": "google_news"
     },
     {
-      "title": "Automakers Discover Humanoid Robots Can't Replace Actual Humans After All - CarBuzz",
-      "summary": "Automakers Discover Humanoid Robots Can't Replace Actual Humans After AllCarBuzz",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pVUF6VC1JUVk0T3VKZEpEZWllT2haOUVNY1NIN0twTjVKZFRUWDBiSDFSZHR5eTF4QTV4SWpXLVI0SGtOb251T2VrY0dlUlZ6Nnh6aXJPdUFmZ1Y0LVNPZHF2c3hHaktwVXdIN2xRcmNiYmxYWURaU1o2MC0?oc=5",
-      "date": "2026-12-07",
-      "source": "CarBuzz",
+      "title": "FF Robotics (FFR) Completes First Industrial Ecosystem Order and Delivery of All New Futurist Ultra to Hodge Industrial Technologies and Signs FF Par - ACROFAN USA",
+      "summary": "FF Robotics (FFR) Completes First Industrial Ecosystem Order and Delivery of All New Futurist Ultra to Hodge Industrial Technologies and Signs FF ParACROFAN USA",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4d0stWV8wcHNuSjEyOWtxNmo4cmhUZmIzUTBlRXFqVWprd1oweFFwX09hcTdZVmJjNkpVTTNHeUxaUS15SHI5Wjg3WXdiU2pfdmVwV2dnMm1JZGtB?oc=5",
+      "date": "2026-12-11",
+      "source": "ACROFAN USA",
       "category": "google_news"
     },
     {
-      "title": "AMD buys robot testing startup Robotec.ai to push further into physical AI - SiliconANGLE",
-      "summary": "AMD buys robot testing startup Robotec.ai to push further into physical AISiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmRPSzdvbzZuaTE4bl9reVFwbUVDNnNxOFMySmJLQ0x1QUtvZzliV0Vxalp3WTgyaHRiZkRla3FSZjBlUFJfZTJSWjNaZzkyRFRHaFFQYS01Zk5JM085OUM1Y2ZWN0xET3NlRlVBdHRyLWMxYldVNkhwZ0VzeGpHZVNLN3NMejRuX0tlMzZjQ1RHOGdESXpPSkE0cEdSNjh6MmktR1ZLUExVQ0xGYWt0bg?oc=5",
-      "date": "2026-12-08",
-      "source": "SiliconANGLE",
-      "category": "google_news"
-    },
-    {
-      "title": "Compound semis driving Physical AI - Electronics Weekly",
-      "summary": "Compound semis driving Physical AIElectronics Weekly",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVhmZm1aVGp0am82WlZaZl9md3BNc1g4RUxyRUNiZ1UzV19kVmhiWnlTdVlCUGdHQkdWdl9vRk1ic2x1MHphQWx0a1dvMDNFQVdZcTBVUGxWTTVjUlZTVTlCSm1sTGMteDZ3WFdGTGxwRUxaeVNtWWdqSmZYZ3FVaHNfNmVfMU51c0V3WUJn?oc=5",
-      "date": "2026-12-08",
-      "source": "Electronics Weekly",
+      "title": "Japan’s Enactic, Nichii Gakkan Partner to Develop Humanoid Robot for Elder Care - AI Insider",
+      "summary": "Japan’s Enactic, Nichii Gakkan Partner to Develop Humanoid Robot for Elder CareAI Insider",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEI1ZjJudmkzLVpRTENhSklwNHBmeEEySkRFSTdXZUlQRUtlZHRnY0dPbzNNZ1lSa1k3TlVGQzlhd21KZHJTcFBYQmhQLU9QUTlkOFViam9mUkR0dHViZEZ5Y0hvOXBYZmh3OWozMFhtSnRSd3k3c0hOenlzdDZ0d1NKc1FSRXBJRkFZTmU3cnY5c0V2RHR1NVdjcUNHMmNWcjVyNzVMTDNwYy1TcFV4d3Q0dDZiQQ?oc=5",
+      "date": "2026-12-09",
+      "source": "AI Insider",
       "category": "google_news"
     },
     {
@@ -480,35 +472,51 @@
       "category": "google_news"
     },
     {
-      "title": "Panasonic Invests in U.S. Humanoid Robot Developer Noble Machines - TradingView",
-      "summary": "Panasonic Invests in U.S. Humanoid Robot Developer Noble MachinesTradingView",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU0MtNDA1RWdLemZqYkl3aUxFMHZzbTFyMzBsMFpLX1NyN2pxMXU4M2F5QVhlREM1RGhqdF9NamVpZVVxY1o4b1RhamdQVG5WNlNtRXRiTEJYZTdNV2RQUnd0cHZpVTgzTmVCbFpBQmI2Skc2Q0h4R3I0V3dEdGNOc3FZb3pYa1VaX3pOX2ZIN3dSOEJqdV9CVXFmV25ydHJLVFNkUzZWaTJmMndHYVVFcFg1NldfUkhqSFZMRjNOYzQyb2dJcXc?oc=5",
+      "title": "CES organizer highlights robotics as key theme at 2027 event - Yonhap News Agency",
+      "summary": "CES organizer highlights robotics as key theme at 2027 eventYonhap News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QVWF4LVkzcjZySThvZndsQkowLWZBM2VBRUpKVXlkWWFTYnBsd2RhTC1DMlYzNENLVHNBdEJvSzJQVERRUTdjVzN4MWI0eVl5blZLOHdlU0NmUQ?oc=5",
       "date": "2026-12-10",
-      "source": "TradingView",
+      "source": "Yonhap News Agency",
       "category": "google_news"
     },
     {
-      "title": "Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs - BetaKit",
-      "summary": "Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso LabsBetaKit",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlRYdmhOQjFmZ0t1SUFGRi0xTVhUU0lsWjVURnhjZzh6WjhDdEhEWm9MRGR2RF9DVEh4OVk4eHlsbG5qZWlFaXRsVl9mWmJKX2pNVEN6TjJPdUxRTUNZM3I5ZC1IYkFmN2VtcFE4VVdYZWJkbURRb041aFZ5RVc0YWlfeFRxcmFKNzdyR2daUWVLM3VLWFh1NHdkNkZZZ05VMWdKSlZtaGRseTQ?oc=5",
-      "date": "2026-12-09",
-      "source": "BetaKit",
+      "title": "Automakers Discover Humanoid Robots Can't Replace Actual Humans After All - CarBuzz",
+      "summary": "Automakers Discover Humanoid Robots Can't Replace Actual Humans After AllCarBuzz",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pVUF6VC1JUVk0T3VKZEpEZWllT2haOUVNY1NIN0twTjVKZFRUWDBiSDFSZHR5eTF4QTV4SWpXLVI0SGtOb251T2VrY0dlUlZ6Nnh6aXJPdUFmZ1Y0LVNPZHF2c3hHaktwVXdIN2xRcmNiYmxYWURaU1o2MC0?oc=5",
+      "date": "2026-12-07",
+      "source": "CarBuzz",
       "category": "google_news"
     },
     {
-      "title": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI Portfolio - StorageReview.com",
-      "summary": "AMD Acquires Robotec.ai to Add Robotics and Autonomous Vehicle Simulation to Its Physical AI PortfolioStorageReview.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1NlOERXTHVxVnRsaGNZVzQyMUxOUHVmRW1LdklHYi1yLVlEZXhJTWFGcDNOYV83UWNwYkdDLV9pUjBrVUdSTUNnemtyS0kyYXJiU1doUjNqWXJySDN3YlFrQlBhLTZDQkExVTNyVHZxOGFmb1lTTERHa2ZUa2JXcGNYMXBnYzBJSFdwa2NCRkJUY2R20gGaAUFVX3lxTE9OLXpnMk1HU3BvZWQxSlpLcTNYRDg3d2dwaE91OFdHR0ROZk5FMGhtUlFqRnZoQ2VYZXZKNjhtTDRpUjZUT19iZzVlMERMU1ZZY3pXRW1tczNjbTd3RndQMGJZcUprVGU3RTZKanNvV2RISkJVWGs5RGR3TVBsN2VaYTZsLVd0VUZTZlp3R3NBbEtRbjFZbG5jRVE?oc=5",
+      "title": "Ricoh Bets on Humanoid Robots as Its Next Service Channel - The Futurum Group",
+      "summary": "Ricoh Bets on Humanoid Robots as Its Next Service ChannelThe Futurum Group",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM2VmMzhxZUhVOWNaclQ4cEhwclZNR1RnblMtcHN5RW1EV2EwNC0wUjd0NnhxbndIcmQ1bS1fZ0c3OTJMYnBwZ1hCTlpjLXNnbzZZcHNQSlBJYXExUjFGUjhZQWVzT2hpS0FsLTlqMGV5NUxqVGhITkNiTmxNMTNZMFJiYVNJYU4tQ1pxTXhEU0hZWFBtNF9R?oc=5",
+      "date": "2026-12-10",
+      "source": "The Futurum Group",
+      "category": "google_news"
+    },
+    {
+      "title": "Xpeng establishes Hong Kong R&D center to expand global robotics and physical AI push - CnEVPost",
+      "summary": "Xpeng establishes Hong Kong R&D center to expand global robotics and physical AI pushCnEVPost",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTBkbTlIV3Z5RjVIZGJIUm1vc3hwQ3BULXA0RlVvaGlFMGZnMjhNaWZ0Z2s0SUtPUkdZdHpJem1UeUhtXzNYSmRKdnN6dEE5OFR6TW1FQy1vOC1HRE9hQ2VZWUNXZWh3M1Z1RlVmc1Y3b2dyYTJSLUNsbTd4dzZOV0VUZFg4NW1wVHNBUA?oc=5",
+      "date": "2026-12-10",
+      "source": "CnEVPost",
+      "category": "google_news"
+    },
+    {
+      "title": "Interview with Amazon Robotics engineer: ‘A robot is a physical system first’ - Robotics & Automation News",
+      "summary": "Interview with Amazon Robotics engineer: ‘A robot is a physical system first’Robotics & Automation News",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNmRGYjBUNzl0UFJSNk4wbzdCOUlDeDVLbi1PS3N0MEMxUW85NElEeG9qcTVVWXVLNXAzYUlzZ0NTb1hZZjd6WlBKSVFQa0hZUFdLMVA5X1RWbmJKYkFOWFBiM3pZVnlFUVdiWWtZSVh4VXo2UjFKM0t4SXdPTmJjY2NwUDhiLXd3MmptQTJKWnFsZzZieDNKRFRXa0JNOFNuZ0xLaUU2UXNDZHRRMFd1ZEF2N0JOUDJ5RGY5RWJGOUNJWGhTNmN6ZW5ONA?oc=5",
+      "date": "2026-12-10",
+      "source": "Robotics & Automation News",
+      "category": "google_news"
+    },
+    {
+      "title": "Compound semis driving Physical AI - Electronics Weekly",
+      "summary": "Compound semis driving Physical AIElectronics Weekly",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVhmZm1aVGp0am82WlZaZl9md3BNc1g4RUxyRUNiZ1UzV19kVmhiWnlTdVlCUGdHQkdWdl9vRk1ic2x1MHphQWx0a1dvMDNFQVdZcTBVUGxWTTVjUlZTVTlCSm1sTGMteDZ3WFdGTGxwRUxaeVNtWWdqSmZYZ3FVaHNfNmVfMU51c0V3WUJn?oc=5",
       "date": "2026-12-08",
-      "source": "StorageReview.com",
-      "category": "google_news"
-    },
-    {
-      "title": "China Wants An Off Switch For AI Humanoid Robots’ Emotion Mode, But Will Human Affection Go Along With The Flip? - Forbes",
-      "summary": "China Wants An Off Switch For AI Humanoid Robots’ Emotion Mode, But Will Human Affection Go Along With The Flip?Forbes",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQREdSbnB6d1BhYURJY0FLT3kwb01RcW9wVFRJMW83WngyTlJleXZpbjlNODN6dXQxSmtvajBSOFdhYmtYUzBVZm9jZjZ4RGFRY05vUHlqWEs5blZBXzNmNGU4bjhfdVZ3RDJKakd0bGp2WDNoTVRYbmwyTVluRDJ2d0JoTEFqQzRVSG4zd2ljeHNVMGFsUFdIc0tWUEh2WmpjZlZGVE9aVTBNWHFudFV6cUVIT1BPMV83a3NuMUYzYlZBWThlSFZCRUJBb2gxdkE0OVRkQ3dyZHhXQTV6U0E?oc=5",
-      "date": "2026-12-09",
-      "source": "Forbes",
+      "source": "Electronics Weekly",
       "category": "google_news"
     },
     {
@@ -520,19 +528,19 @@
       "category": "google_news"
     },
     {
+      "title": "China Wants An Off Switch For AI Humanoid Robots’ Emotion Mode, But Will Human Affection Go Along With The Flip? - Forbes",
+      "summary": "China Wants An Off Switch For AI Humanoid Robots’ Emotion Mode, But Will Human Affection Go Along With The Flip?Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQREdSbnB6d1BhYURJY0FLT3kwb01RcW9wVFRJMW83WngyTlJleXZpbjlNODN6dXQxSmtvajBSOFdhYmtYUzBVZm9jZjZ4RGFRY05vUHlqWEs5blZBXzNmNGU4bjhfdVZ3RDJKakd0bGp2WDNoTVRYbmwyTVluRDJ2d0JoTEFqQzRVSG4zd2ljeHNVMGFsUFdIc0tWUEh2WmpjZlZGVE9aVTBNWHFudFV6cUVIT1BPMV83a3NuMUYzYlZBWThlSFZCRUJBb2gxdkE0OVRkQ3dyZHhXQTV6U0E?oc=5",
+      "date": "2026-12-09",
+      "source": "Forbes",
+      "category": "google_news"
+    },
+    {
       "title": "AMD Is Betting on Robots and Self-Driving Cars With Robotec.ai, Its Second \"Physical AI\" Deal - 24/7 Wall St.",
       "summary": "AMD Is Betting on Robots and Self-Driving Cars With Robotec.ai, Its Second \"Physical AI\" Deal24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZGJXYW1FMk1SdUFtYnhTZHFKT1V6YlNnQXJxdUVEdnBoR0tZVVI4eEdIUUxVMjNfMkZ5UzBrcHh0SUtyVk9IckRfVXJvSEZub3F5LUVPVzU4VXMtTFQ1ZUtQMkNkZUNoTDVrSUV2bFJBVVJNRVczM0drYnhlVm5BcUdiWmt4cThVZ25aV2JpTlROMzFoRGVKS1VFZU1ZTHBObzB0WDdXRXMydnNETm1DQ0RwZXhVenhRbDVxWDFiWWN1eWduc0N6Z29jdzJnX1k?oc=5",
       "date": "2026-12-08",
       "source": "24/7 Wall St.",
-      "category": "google_news"
-    },
-    {
-      "title": "Citi favours China machine vision, robotics stocks as physical AI gains traction - Investing.com",
-      "summary": "Citi favours China machine vision, robotics stocks as physical AI gains tractionInvesting.com",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb3Nyd2x6aG9vT2I5U1N3QnJ5OWVyZzhVN2YtZmdsRkw5U1lYUU1JbjBYZl93c3BTRElTbktsWC1ZZFU3Z3lTV3k1S0JpM1RtRXI3UXJNV1Jka29FRFBrVUQ1VDNkVHlYdlVSVDFaSnZQT2JGSDBEaUl4MS1QRFYzX29NQ3pKSEllTW50aUotOExNOTc4RlNTZWNBeFkwLURMMW5pQ1Q1Y2VyRFZyU2pqbE9xSXlPSFhPUS1tMlRrRnI1elJ5LW5DSkdtT1ZTMG9XdXc?oc=5",
-      "date": "2026-12-08",
-      "source": "Investing.com",
       "category": "google_news"
     },
     {
@@ -544,27 +552,27 @@
       "category": "google_news"
     },
     {
-      "title": "IL Signs Shipbuilding-Focused Physical AI Pact with Tetragen; Expands Zinova Robot Hand Supply - BigGo Finance",
-      "summary": "IL Signs Shipbuilding-Focused Physical AI Pact with Tetragen; Expands Zinova Robot Hand SupplyBigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBreHAtanFxZ2lZWUcxSF8yNEJTWWZFNks3OGN3LXI3VkowNkxBYm93NTdmZUpEeHktQjVjby1RcWNlT2tlNGZ4WGZ4bE1iWUFtaU9sVEk2dUlqUUdDYkRzMThuemtYbHJiaXgtbDF5LWNzdGd4c0E?oc=5",
-      "date": "2026-12-07",
-      "source": "BigGo Finance",
+      "title": "Chinese suppliers have cut robotic hand costs from $7,400 to around $1,000 - TechRadar",
+      "summary": "Chinese suppliers have cut robotic hand costs from $7,400 to around $1,000TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUy1ybVlIVmNyWVlCNDNxTW5fUl9zTERUUU1NRHlvdFN6UnR2ZUdFSmNpWkZ5eGp0LXdIcHBpNTVRYTZ2YXZ3YllfM2J1UXpQTlRCV2VYbEktVTBROHNtUDItazVpVC1CR3B5eExVWUtNTW9TeEliT3huVjAyLUc3akZHdXluR0loRkN5M094U3BUUngtYzNFSVFHQ21HRDY3WUZJOTNIMjUwek9IbllaTmF3amxpRFM3b1NJNk1GWDJLaGxYXzRKY1RGbUFGT2d1Z09Pc1h5b2RIV1g0VG56M3NPV0FuQXloQVdOTnFVbWdkblhqVG4yZkN3TFRhM2lfYnBPNEpPQ1hYckhFZmNFLVdfQXNYUE03?oc=5",
+      "date": "2026-12-09",
+      "source": "TechRadar",
       "category": "google_news"
     },
     {
-      "title": "Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead Growth - Unite.AI",
-      "summary": "Humanoid Robot Shipments Pass 16,000 as Service Deployments Lead GrowthUnite.AI",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DejBPXzBaem9fYWJneHhHTXZFNXY2WWtva3k1MjZsXzRSWXY0cmhWdGFscnNMY0tENXVUZmVjLTNiRm0tT00yc0t1Vi1RUXBVd25xdENoeTB6UUpITmd5SWJqbWc0MVZKWnZpSTJ5NFd0c3owX2cxTTRyNjZJZ2s?oc=5",
-      "date": "2026-12-07",
-      "source": "Unite.AI",
+      "title": "Safety standards remain hurdle for humanoid robot adoption beyond factories, says NXP - digitimes",
+      "summary": "Safety standards remain hurdle for humanoid robot adoption beyond factories, says NXPdigitimes",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMG15eEROUXAyZnVoNEZaaHNLUDlPa0xSa25ab1F4cndCcnN3SlJoZU93WEJKSEsyRk4tS1oyVTNGQTNtOFFacTdZd1AwdFZKalJ4LUxySmZDcG51a0hzSEtoblJsSzRkalpOdHBwVHpEMUdHVVlWNTJSWXBpRWIyanAteWQ?oc=5",
+      "date": "2026-12-10",
+      "source": "digitimes",
       "category": "google_news"
     },
     {
-      "title": "China Proposes Mandatory Humanoid Robot Standards, Including Emotional Safeguards - AI Insider",
-      "summary": "China Proposes Mandatory Humanoid Robot Standards, Including Emotional SafeguardsAI Insider",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclEyYl8zTUtvcVozNzNDN0RZX0pEN09ERTBMdEF5VElFSHNlaVVLRjlxMVpOdUpTUmhsQTZkTzVlakJMT0NLWnVJc2w2OUVOVUJpNE0zYm1LTzFVbFBMTVM4ZVlKVVJySUlwM2NxYi1ib2RmWk9CR1VlbTR4TEhJRjNWZy1MaWdUcEdTOEk2R3RzQlZ5eEhLd1dzQmxPSGlOM2lZR2R0SlZFaTREZGRPcTB6eWcyN01pUWc?oc=5",
-      "date": "2026-12-04",
-      "source": "AI Insider",
+      "title": "From autonomous cities to industrial humanoids, GITEX GLOBAL 2026 explores the next frontier of physical Artificial Intelligence (AI) - Africa.com",
+      "summary": "From autonomous cities to industrial humanoids, GITEX GLOBAL 2026 explores the next frontier of physical Artificial Intelligence (AI)Africa.com",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTXpoZHl6dTJFVHRKWktjc0V0RTM3TFdRQ1ZiQU9DQWVYZjdmTDNDWUhGOE5fRl9QUjVsaVlLQmZ4LVVsTHJzdGptcl84X280d3hqOWpyNWtnOEptN1QwVVFBbTZhWWZWYnJIam9rOU9BdnVZQnlzOXRkWTc5WG1IZWFyUTN4ZW1ycW1ySVM4SzNnVWFUMTUwSENjekk2cUtZbWxfaWRsNkpVbnZMQXdTWXhGNFdjVEc3dFRkYXV6bk9tc0YtbjJfUGZJbTg2ZndTZkRHenIyTk1URldkcllHZVd4dlg1dlNJ?oc=5",
+      "date": "2026-12-11",
+      "source": "Africa.com",
       "category": "google_news"
     },
     {
@@ -576,19 +584,11 @@
       "category": "google_news"
     },
     {
-      "title": "Why Physical AI Depends on Reliable Robotic End-of-Arm Hardware - Design News",
-      "summary": "Why Physical AI Depends on Reliable Robotic End-of-Arm HardwareDesign News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjdZT0d4Z2Y4Q1EwNDhHdGVsdFhfcUNuMEVxZG9iQU1PQzctaEZ2NG5WREc0WFJlQ3l5WllEQjU4ck0weU5sOXRndlVydmRRUVh5ekRIcnNpeEdrTC1yZWdpcHhMVDJ6YkdXT2c2d1BNS3VmdExfVWtselpQblhPajJ2VThzZXZhM2lVRkRpQktBMnFlSlZXdTdNdkFqaVZrQlVV?oc=5",
-      "date": "2026-12-04",
-      "source": "Design News",
-      "category": "google_news"
-    },
-    {
-      "title": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI - HotHardware",
-      "summary": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AIHotHardware",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
-      "date": "2026-12-08",
-      "source": "HotHardware",
+      "title": "XPENG Adds Hong Kong Centre to Global Physical AI Research Network - Unite.AI",
+      "summary": "XPENG Adds Hong Kong Centre to Global Physical AI Research NetworkUnite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanB0NWpQbnR1aU96ZS1EbVVrN1REZm9Sd1VXSFpjUEFlNXVqQTZnZzAwUnpSdFM4LUcwaG9fOGJNM0JVX1ExbjQ5dTIxRVVkNEo4RWlwVkFfUzlkc2Rpcm85a2tBUGFIaVY4cmxXZHFsanhURHpzYmhyNkFhaDRRak9TNzNad3JEcHlxWHp1MDBnZw?oc=5",
+      "date": "2026-12-10",
+      "source": "Unite.AI",
       "category": "google_news"
     },
     {
@@ -600,6 +600,30 @@
       "category": "google_news"
     },
     {
+      "title": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AI - HotHardware",
+      "summary": "AMD Acquires Robotec.ai To Challenge NVIDIA In Physical AIHotHardware",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYmRad0NjLVlRUlUwREprTFZMN2k5VVBhLUdRZWcxc2xUYkxxQ0RkTlNjV1RZZkU2YnVFdDZHQ1h1TWw5T2o2cUVvXzhmR25nTzRqa2dsNkhQMEI1Umx3U3cxOTAxQk1xMEoyOWxhZVdjQzFYQ0pDTDhWUm9YZ0REMS16cF9iR3FpSnNBVzAyTQ?oc=5",
+      "date": "2026-12-08",
+      "source": "HotHardware",
+      "category": "google_news"
+    },
+    {
+      "title": "LatentWorlds Raises $31M in Seed Funding to Build Data Infrastructure for Physical AI - AI Insider",
+      "summary": "LatentWorlds Raises $31M in Seed Funding to Build Data Infrastructure for Physical AIAI Insider",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkJ5dHQyZjNyeGV5dG1mWFNXVTdoZkdsZ3M0eXVNcVQ0WWV2NmxOd2hBa3ZLNUtiQ3g1N0p0bzN6TEVFeGNQSnhXSWlQUWtNSkt6aWxKbzN2V3J6a2ZScmZfRk1QNzVkRFJKMk1Mc1VwaFJoaS1EcjBscG96MVRUMnRJbWZKMmh3WkxrN2ozX2pZQ3hwS0E0SmZOUm9ZOGduYVU0dnRyY2xaaUJHSmpxamVxZ3d4cDFTY1lJblhoQQ?oc=5",
+      "date": "2026-12-10",
+      "source": "AI Insider",
+      "category": "google_news"
+    },
+    {
+      "title": "XPENG Unveils Turing Physical AI Architecture, and Debuts Advanced General-Purpose Humanoid Robot IRON - Investing News Network",
+      "summary": "XPENG Unveils Turing Physical AI Architecture, and Debuts Advanced General-Purpose Humanoid Robot IRONInvesting News Network",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTTU4RHc4aWZ5T0xaS3F3QU9GendQa3d0SFBULWxXaVp2ZkhMYldBRG1CYUxOYzlPOHhOOUZnUE5yVmxEeTVzNzlmdkVodDZNem1wZ0tkXzlsNHliVjFnUWJvM1NwNTUzNHZncjBjaGRxakV5U05CcmJQR2RsbDVIcEJrNV9yT0VmQUk5WmtUVWRaZmZnQlZ3VkQ0NzhFMWZGRkt3VGZXS1NsZjVQbG5BX28xdFR4d3NfUzFxU3lIRFFlSEdoWTZB?oc=5",
+      "date": "2026-11-25",
+      "source": "Investing News Network",
+      "category": "google_news"
+    },
+    {
       "title": "Samsung's humanoid bet puts sensors in the hands of physical AI - Fierce Sensors",
       "summary": "Samsung's humanoid bet puts sensors in the hands of physical AIFierce Sensors",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTRXUzV6bTNma0RNNjNWNWN0aU94cDI3NUwwWEhnSVJuaUJWLTlEQXpqTDdfQzZGQ3JKdDI5OXFra283TExBVVVoZXM2b2ZhQWNEVU9nZGt0clRfbnNjRmxxTlBnc2FZR253SjI0bzYxbUVpc2dXSU0wV0ZsUFJQV1YtMVJicm1rRHpmSUQzZnVDYmhwc0cwcXkzNkFVUQ?oc=5",
@@ -608,43 +632,19 @@
       "category": "google_news"
     },
     {
-      "title": "Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF - Unite.AI",
-      "summary": "Abu Dhabi Securities Exchange Lists Humanoid Robotics ETFUnite.AI",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlppU0dHR2tHQlk3VE9KbURJRGlBbW15U0FuUEVMVWs1X2g0S2tQbUJ4R2U2SzRiUFJ0Ty1kaGJmV3dQNHhuRUticlVBSlNPRzJXV0xRU2Z1TXZ3YWJkWWZfcUcyOUZyU3lMRnIyUW5CaGhISVJieWlCemRMa3BBUmdIQjFJZw?oc=5",
-      "date": "2026-12-09",
-      "source": "Unite.AI",
+      "title": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked. - Business Insider",
+      "summary": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked.Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5",
+      "date": "2026-12-08",
+      "source": "Business Insider",
       "category": "google_news"
     },
     {
-      "title": "Physical AI: Who will control the intelligence powering the world’s robots? - Intelligent CIO",
-      "summary": "Physical AI: Who will control the intelligence powering the world’s robots?Intelligent CIO",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWVtYnlVQll6MmhtVGJ3bS1SM29uYVZkLXFOMkdWZndpUlh4YjRTaXNyakFkaWZqemVDZHpONjBybW8zQUVVeUdGUklEcHZZWWg1NzhHZ1lzT0pfbWRYWkdtRlpKOEJHOENPYjJfc0ZTenVTcTMwSjVEb241VGFmajJBZVRjajZrdHE3V0pVcE9VTEVkeXZaNl9wTnVPdzVwRk13TmdNTWU2ZFpUNGxDZElRSC1ucG5JQjkzY0dlMkxqOVU2eExzMg?oc=5",
-      "date": "2026-11-30",
-      "source": "Intelligent CIO",
-      "category": "google_news"
-    },
-    {
-      "title": "Nvidia’s big bet on physical AI aims for safer robotaxis, humanoid robots - Ars Technica",
-      "summary": "Nvidia’s big bet on physical AI aims for safer robotaxis, humanoid robotsArs Technica",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFdGb2V6YWlNaUZ2Q0MzSzI1d3o5X0ZRa2xCckNpX3NnTk9pMnJWMTNwY1Z4STB0QTZaTFhCQVNnUjlFLXlNbUJOejJ1aEYtTVFlcE81QkJjbXdaQnIzVHdxZ3pQeEI5NGNXNE4wMzVuRjRpMC00cDlCUHRteWpyc2tidjRzSlFkaTJUakdIYnBGSGhsN3dZM2VXUGlOd1RzVEs3elhCS0NWSG8?oc=5",
-      "date": "2026-10-08",
-      "source": "Ars Technica",
-      "category": "google_news"
-    },
-    {
-      "title": "Hyperhands unveils world’s first pin-free bionic dexterous robotic hand - Robotics & Automation News",
-      "summary": "Hyperhands unveils world’s first pin-free bionic dexterous robotic handRobotics & Automation News",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWUFKV3ZJRVZPYmd5dktZMXFMLXhRZHlCWFdOakhqRnZ2ckZ2SlN2cmhvTUpzbWxjSDZXc19vR0JCSVFNTUVkNFg1cjg0emtsUkxvV1dmc1ctOU1hVGVtMGpxTjFSbFJiWW1VZGFYVEhiMEdzS09lOF8yV2ZwTnNUeWN0ODJaMXhwRTRjZG5Ca3hqcjk3cTNsSnNmY2xBM3pNdzNkbzZjQkI3V1NOb2Z2bnM1WXVya3A0N2xsdXBKZ3ZCa3dZR1E?oc=5",
-      "date": "2026-12-09",
-      "source": "Robotics & Automation News",
-      "category": "google_news"
-    },
-    {
-      "title": "Physical AI at AWS re:Invent 2026 | Amazon Web Services - Amazon Web Services (AWS)",
-      "summary": "Physical AI at AWS re:Invent 2026 | Amazon Web ServicesAmazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YNEdWT1dpdVNjNlE0M1hKVUJzTVVsbC1pRkNQanVZMm1PRVhISlY0WE1tMW9VNTl0WFZZcV9LeTg1S3NRTVFwX2staFo2aVFseXhuTXFnS1BIWThHQnFTV203YTBPbi1saVRvN3hhYmJFa2ZQQV82TU83dXdTcVk?oc=5",
-      "date": "2026-11-24",
-      "source": "Amazon Web Services (AWS)",
+      "title": "IL Signs Shipbuilding-Focused Physical AI Pact with Tetragen; Expands Zinova Robot Hand Supply - BigGo Finance",
+      "summary": "IL Signs Shipbuilding-Focused Physical AI Pact with Tetragen; Expands Zinova Robot Hand SupplyBigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBreHAtanFxZ2lZWUcxSF8yNEJTWWZFNks3OGN3LXI3VkowNkxBYm93NTdmZUpEeHktQjVjby1RcWNlT2tlNGZ4WGZ4bE1iWUFtaU9sVEk2dUlqUUdDYkRzMThuemtYbHJiaXgtbDF5LWNzdGd4c0E?oc=5",
+      "date": "2026-12-07",
+      "source": "BigGo Finance",
       "category": "google_news"
     },
     {
@@ -656,6 +656,46 @@
       "category": "google_news"
     },
     {
+      "title": "Physical AI: Who will control the intelligence powering the world’s robots? - Intelligent CIO",
+      "summary": "Physical AI: Who will control the intelligence powering the world’s robots?Intelligent CIO",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWVtYnlVQll6MmhtVGJ3bS1SM29uYVZkLXFOMkdWZndpUlh4YjRTaXNyakFkaWZqemVDZHpONjBybW8zQUVVeUdGUklEcHZZWWg1NzhHZ1lzT0pfbWRYWkdtRlpKOEJHOENPYjJfc0ZTenVTcTMwSjVEb241VGFmajJBZVRjajZrdHE3V0pVcE9VTEVkeXZaNl9wTnVPdzVwRk13TmdNTWU2ZFpUNGxDZElRSC1ucG5JQjkzY0dlMkxqOVU2eExzMg?oc=5",
+      "date": "2026-11-30",
+      "source": "Intelligent CIO",
+      "category": "google_news"
+    },
+    {
+      "title": "China Proposes Mandatory Humanoid Robot Standards, Including Emotional Safeguards - AI Insider",
+      "summary": "China Proposes Mandatory Humanoid Robot Standards, Including Emotional SafeguardsAI Insider",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclEyYl8zTUtvcVozNzNDN0RZX0pEN09ERTBMdEF5VElFSHNlaVVLRjlxMVpOdUpTUmhsQTZkTzVlakJMT0NLWnVJc2w2OUVOVUJpNE0zYm1LTzFVbFBMTVM4ZVlKVVJySUlwM2NxYi1ib2RmWk9CR1VlbTR4TEhJRjNWZy1MaWdUcEdTOEk2R3RzQlZ5eEhLd1dzQmxPSGlOM2lZR2R0SlZFaTREZGRPcTB6eWcyN01pUWc?oc=5",
+      "date": "2026-12-04",
+      "source": "AI Insider",
+      "category": "google_news"
+    },
+    {
+      "title": "Abu Dhabi Securities Exchange Lists Humanoid Robotics ETF - Unite.AI",
+      "summary": "Abu Dhabi Securities Exchange Lists Humanoid Robotics ETFUnite.AI",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlppU0dHR2tHQlk3VE9KbURJRGlBbW15U0FuUEVMVWs1X2g0S2tQbUJ4R2U2SzRiUFJ0Ty1kaGJmV3dQNHhuRUticlVBSlNPRzJXV0xRU2Z1TXZ3YWJkWWZfcUcyOUZyU3lMRnIyUW5CaGhISVJieWlCemRMa3BBUmdIQjFJZw?oc=5",
+      "date": "2026-12-09",
+      "source": "Unite.AI",
+      "category": "google_news"
+    },
+    {
+      "title": "Nvidia’s big bet on physical AI aims for safer robotaxis, humanoid robots - Ars Technica",
+      "summary": "Nvidia’s big bet on physical AI aims for safer robotaxis, humanoid robotsArs Technica",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFdGb2V6YWlNaUZ2Q0MzSzI1d3o5X0ZRa2xCckNpX3NnTk9pMnJWMTNwY1Z4STB0QTZaTFhCQVNnUjlFLXlNbUJOejJ1aEYtTVFlcE81QkJjbXdaQnIzVHdxZ3pQeEI5NGNXNE4wMzVuRjRpMC00cDlCUHRteWpyc2tidjRzSlFkaTJUakdIYnBGSGhsN3dZM2VXUGlOd1RzVEs3elhCS0NWSG8?oc=5",
+      "date": "2026-10-08",
+      "source": "Ars Technica",
+      "category": "google_news"
+    },
+    {
+      "title": "Physical AI at AWS re:Invent 2026 | Amazon Web Services - Amazon Web Services (AWS)",
+      "summary": "Physical AI at AWS re:Invent 2026 | Amazon Web ServicesAmazon Web Services (AWS)",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YNEdWT1dpdVNjNlE0M1hKVUJzTVVsbC1pRkNQanVZMm1PRVhISlY0WE1tMW9VNTl0WFZZcV9LeTg1S3NRTVFwX2staFo2aVFseXhuTXFnS1BIWThHQnFTV203YTBPbi1saVRvN3hhYmJFa2ZQQV82TU83dXdTcVk?oc=5",
+      "date": "2026-11-24",
+      "source": "Amazon Web Services (AWS)",
+      "category": "google_news"
+    },
+    {
       "title": "Japan’s Humanoid Robot Restart in 2026: From HRP Heritage to the Factory Floor - AI Insider",
       "summary": "Japan’s Humanoid Robot Restart in 2026: From HRP Heritage to the Factory FloorAI Insider",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamQwUHV6TmFUY21lUTJlRTRvTXRpQzZKckZFemJ4S05Pa0x5RzZwV2xqRVV4dkZPay04WFB6ejEyOFppbTBrRWxGS3FHdlBjWEV2RVc5Rmlla01hbDAwUmxqMm92SHRFaGg0c3FQLW1vNHNzRnp5U0VVMGNacmpObVd5REhTR2dSXzJNTHRnOFFNSE9YM1J2U2NtTm5NWXl3STJvUVhJWUhFU2s5OTN2OFYwT2s?oc=5",
@@ -664,11 +704,11 @@
       "category": "google_news"
     },
     {
-      "title": "XPENG to Showcase Its Physical AI Push at Annual AI Day, Featuring Its Latest Humanoid Robot in Action - Investing News Network",
-      "summary": "XPENG to Showcase Its Physical AI Push at Annual AI Day, Featuring Its Latest Humanoid Robot in ActionInvesting News Network",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemh6a2R3dGZRdkhKMVZSWjFqVVRWUXI2N2g1ZllnVXVpTHJON0dGX2J5Z0VzYlRGZzFPNkNsT1RrcG1Odm9xb2RhcndNSGE2LXZtd1dRMC1YMGdSaGFnVW04eXVPemlmU0tDcnRZaklfdUw4U2d0ZTJEeFM0U2RCTUMzV1c2ekVwWGhpOS1JeURRV3hEN2doVGZranVKdjFlYmhVZlNjLXFBT1VfcFF1cjNWcDMtbkRFSFhPZ2dnNkdEY1RnVjM4?oc=5",
-      "date": "2026-11-19",
-      "source": "Investing News Network",
+      "title": "XPENG Sets Up Hong Kong R&D Center for Physical AI Research - The EV Report",
+      "summary": "XPENG Sets Up Hong Kong R&D Center for Physical AI ResearchThe EV Report",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrZEl5OEc2Nndib0NkNG41QWViem1aVHpNMlFYd1JvWHlXNk1UcXRJMV9VYTNDbWItVE15NzFJeVBrTEhwU09rZElNRkZhcVFvZ09JY0pCMHVacU1MRFlBcUJnbzM1bDQ0anZRRGFB?oc=5",
+      "date": "2026-12-10",
+      "source": "The EV Report",
       "category": "google_news"
     },
     {
@@ -680,51 +720,11 @@
       "category": "google_news"
     },
     {
-      "title": "How physical AI is transforming robotics across industries - Capgemini",
-      "summary": "How physical AI is transforming robotics across industriesCapgemini",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JcFEyNUxidzg1M3pyZURxQ18xek1PekVOa2J4Vk1leTVuMkd0TlBKQ0lqLXBJWjFFR3lhdkU5TFp0Y3U3bzBDamFkdDNNY1dTWjM3X25mTUhlUExBT1pwa0RCaEVXcjlTMVIybF93SmowNUVqYkdjUlFmb1RjZw?oc=5",
-      "date": "2026-11-22",
-      "source": "Capgemini",
-      "category": "google_news"
-    },
-    {
-      "title": "China’s industrial scale could power its physical AI rise - East Asia Forum",
-      "summary": "China’s industrial scale could power its physical AI riseEast Asia Forum",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMno4YkRVRjNxZTNyc2tsT2Z4ekt3aWJvZ3hIYnBpY01lam8weHp6dWxRZnhEcXk0TGthNG1jUXMzek9fVkdoT2dZSHlYZjlzTThKUHk4MGxPVVZMX3otRzJvWnlucXlDZjNsc0tEWGV5MWR5a3NodkNndzBCeEJKUkgtWkI1dXk0ZjZkWWtyc3hUcmM0VEwzMnpB?oc=5",
-      "date": "2026-11-25",
-      "source": "East Asia Forum",
-      "category": "google_news"
-    },
-    {
-      "title": "Oxa gains TÜV SÜD safety certification for autonomous terminal tractor using physical AI - Robotics & Automation News",
-      "summary": "Oxa gains TÜV SÜD safety certification for autonomous terminal tractor using physical AIRobotics & Automation News",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQXpTbWsweVhuZU1WTTdZeGxqRlJIUDBkUXRQdC1qZWFsc1YtNWtXT1Jablphcy12NGM3RnNCTGtCRjBwNFhWUlJTeHNiT1ZXc0czeHFicXQ5bU1BcDdDU2s0YzAyWEVWTlg5M3JjM1hMQXlkMEF0U0ZHTUFrbGZ4LWl1TExXRElMNXRSLVgxWGhtNXJ5WEtXUGpiaWdwbGVSV2I1bEQyWEowQldmREM4V3hURUtSR3pqMTk4MUw2UkozRXlGWFVsT0NDNVdrMUFWaEFHMC1PS1lSLXNpbnc?oc=5",
-      "date": "2026-12-08",
-      "source": "Robotics & Automation News",
-      "category": "google_news"
-    },
-    {
-      "title": "Physical AI likely to move to the front in 2027 - Constellation Research",
-      "summary": "Physical AI likely to move to the front in 2027Constellation Research",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR19Mb2lRbkpPQXVvSXFXUVI4eUtYTU51QzdZTnc4LXVaeEUxSTFsX2pDVU1FcW45X0lUby1oYlBpbnBqLU1uMTZKTHBhSkp0NEkzcVJiTDJPd1g5TVJaT1JXa1pmdFZ4WE9NZnlraWd2b2U5VkFqV3hPQjUwQVFNS2dGcWNLUQ?oc=5",
-      "date": "2026-11-22",
-      "source": "Constellation Research",
-      "category": "google_news"
-    },
-    {
-      "title": "Xpeng ramps up physical AI push with Q2 2027 Iron robot launch and global smart driving subscriptions - CnEVPost",
-      "summary": "Xpeng ramps up physical AI push with Q2 2027 Iron robot launch and global smart driving subscriptionsCnEVPost",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQnA5MFpMYmphSXlhYnFkMVZKUGpDZ0x4V2FuaUxzNlQ4LWx0bzJHVll6VnE3ZV9JeGNHLXVEeXlDVzNnNDRTY1RocVg2b05VaVZ6SHNKTDBvZWg3MlRpMnM4RG82OHRWSExHOVRMRjVqWFpyYWRva1RBdHJNcXhSS0Rn?oc=5",
-      "date": "2026-11-25",
-      "source": "CnEVPost",
-      "category": "google_news"
-    },
-    {
-      "title": "XPENG to Showcase Its Physical AI Push at Annual AI Day, Featuring Its Latest Humanoid Robot in Action - Nasdaq",
-      "summary": "XPENG to Showcase Its Physical AI Push at Annual AI Day, Featuring Its Latest Humanoid Robot in ActionNasdaq",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeV9OQ05zc2t4ZEhrbnNfanJSOWJxTFA3MHpXOXU0UEs4RnVLRzIyS0pCNFBDTHd5ZklQZWs2S3RBZkdrUWJiaE5GZkF3U1VCRjdqaHpJYWMyVUdTd3l1ZW5RQ1dSTG9yUEZqdndaLWV6dUJXaVBVYTFpdEdvZWh0WFhGcWlkNVRVaXZVVzNTQjg3SEkxU1p2dW5EbWhnWmlFTkRlYktDU2ZUSm1yV0sxZFZwUFNOejVwN0h0ZnFrMA?oc=5",
+      "title": "XPENG to Showcase Its Physical AI Push at Annual AI Day, Featuring Its Latest Humanoid Robot in Action - Investing News Network",
+      "summary": "XPENG to Showcase Its Physical AI Push at Annual AI Day, Featuring Its Latest Humanoid Robot in ActionInvesting News Network",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemh6a2R3dGZRdkhKMVZSWjFqVVRWUXI2N2g1ZllnVXVpTHJON0dGX2J5Z0VzYlRGZzFPNkNsT1RrcG1Odm9xb2RhcndNSGE2LXZtd1dRMC1YMGdSaGFnVW04eXVPemlmU0tDcnRZaklfdUw4U2d0ZTJEeFM0U2RCTUMzV1c2ekVwWGhpOS1JeURRV3hEN2doVGZranVKdjFlYmhVZlNjLXFBT1VfcFF1cjNWcDMtbkRFSFhPZ2dnNkdEY1RnVjM4?oc=5",
       "date": "2026-11-19",
-      "source": "Nasdaq",
+      "source": "Investing News Network",
       "category": "google_news"
     }
   ]

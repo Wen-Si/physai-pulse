@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_updated": "2026-12-17 03:52:16",
-    "last_updated_utc": "2026-12-17 03:52:16 UTC",
-    "total_sources_collected": 680,
+    "last_updated": "2026-12-18 03:05:11",
+    "last_updated_utc": "2026-12-18 03:05:11 UTC",
+    "total_sources_collected": 673,
     "collector": "RPA Global News Collector v1.0",
     "ai_model": "Zhipu GLM-4.5-Flash"
   },
@@ -12,35 +12,35 @@
         "company": "Figure AI",
         "title": "Figure 03人形机器人实现工厂量产部署",
         "summary": "Figure AI宣布其第三代人形机器人Figure 03已在宝马工厂完成首批部署，实现产线物料搬运与质量检测自动化任务。",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "产品发布"
       },
       {
         "company": "Tesla",
         "title": "Optimus机器人在工厂内实现自主导航与操作",
         "summary": "特斯拉展示了Optimus机器人在超级工厂内自主导航、搬运电池组并执行精密组装任务的最新视频。",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "产品发布"
       },
       {
         "company": "Unitree",
         "title": "宇树科技发布G1 Pro消费级人形机器人",
         "summary": "宇树科技推出G1 Pro人形机器人，配备灵巧手和AI视觉系统，瞄准教育与服务市场。",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "产品发布"
       },
       {
         "company": "Boston Dynamics",
         "title": "Atlas电驱版完成工厂测试并与丰田达成合作",
         "summary": "波士顿动力全新电动版Atlas机器人在丰田工厂完成测试，双方签署战略合作协议。",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "战略合作"
       },
       {
         "company": "Agility Robotics",
         "title": "Digit机器人在亚马逊仓库完成百万次拣选",
         "summary": "Agility Robotics的Digit双足机器人在亚马逊物流中心累计完成超过100万次商品拣选任务。",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "市场扩张"
       }
     ],
@@ -52,7 +52,7 @@
         "valuation": "26亿美元",
         "investors": "微软、OpenAI、NVIDIA、贝佐斯",
         "summary": "Figure AI完成6.75亿美元B轮融资，估值达26亿美元。",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "company": "Skild AI",
@@ -61,7 +61,7 @@
         "valuation": "10亿美元",
         "investors": "Lightspeed、Coatue、亚马逊",
         "summary": "Skild AI完成A轮融资，跻身独角兽行列。",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "company": "Physical Intelligence",
@@ -70,7 +70,7 @@
         "valuation": "4亿美元",
         "investors": "Khosla Ventures、Lux Capital",
         "summary": "Physical Intelligence完成7000万美元种子轮融资。",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "company": "1X Technologies",
@@ -79,7 +79,7 @@
         "valuation": "10亿美元",
         "investors": "OpenAI、EQT Ventures",
         "summary": "1X Technologies完成B轮融资，推进NEO家庭机器人研发。",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "company": "Apptronik",
@@ -88,7 +88,7 @@
         "valuation": "16亿美元",
         "investors": "B Capital、Google Ventures",
         "summary": "Apptronik完成A轮融资，加速Apollo机器人商业化。",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "tech": [
@@ -97,35 +97,35 @@
         "summary": "NVIDIA推出Project GR00T，专为人形机器人设计的通用基础模型。",
         "company": "NVIDIA",
         "significance": "首个面向人形机器人的通用基础模型",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "title": "Figure AI展示端到端视觉-语言-动作模型",
         "summary": "Figure AI展示了其自研的VLA模型，可直接从摄像头输入生成关节控制指令。",
         "company": "Figure AI",
         "significance": "端到端学习突破，简化机器人控制流水线",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "title": "Google DeepMind发布RT-2大规模机器人模型",
         "summary": "RT-2模型将视觉-语言模型与机器人控制结合，实现跨任务泛化能力。",
         "company": "Google DeepMind",
         "significance": "视觉-语言-动作统一架构",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "title": "Stanford推出Mobile ALOHA低成本遥操作平台",
         "summary": "斯坦福发布Mobile ALOHA系统，以3.2万美元成本实现双臂移动操作。",
         "company": "Stanford University",
         "significance": "大幅降低具身智能研究成本",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "title": "波士顿动力Atlas实现全身动态平衡控制突破",
         "summary": "新版电动Atlas采用强化学习训练的全身控制器，可在不规则地形上跑步跳跃。",
         "company": "Boston Dynamics",
         "significance": "强化学习在人形机器人全身控制中的里程碑应用",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "voices": [
@@ -134,35 +134,35 @@
         "title": "CEO, Tesla",
         "quote": "人形机器人将是有史以来最大的产品，远超汽车业务。",
         "context": "在特斯拉股东大会上讨论Optimus机器人战略",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "name": "Jensen Huang",
         "title": "CEO, NVIDIA",
         "quote": "物理AI的ChatGPT时刻即将到来。我们正在构建从芯片到模型的全栈基础设施。",
         "context": "在GTC 2026主题演讲中发布Project GR00T",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "name": "Brett Adcock",
         "title": "CEO, Figure AI",
         "quote": "我们的目标是在未来十年内将数十亿台人形机器人部署到全球工厂和家庭中。",
         "context": "在Figure AI B轮融资发布会上",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "name": "Sam Altman",
         "title": "CEO, OpenAI",
         "quote": "物理AI是AGI的最后一块拼图。当智能能够操控物理世界时，我们将真正看到AGI的完整形态。",
         "context": "在达沃斯世界经济论坛讨论AI未来",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "name": "Demis Hassabis",
         "title": "CEO, Google DeepMind",
         "quote": "具身智能是通向AGI的关键路径之一。机器人需要在真实世界中学习才能获得真正的常识理解能力。",
         "context": "在DeepMind robotics研讨会上",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ]
   },
@@ -172,35 +172,35 @@
         "company": "Figure AI",
         "title": "Figure 03 Humanoid Robot Deployed in Factory Mass Production",
         "summary": "Figure AI announced its Figure 03 humanoid robot has been deployed in BMW factories, performing material handling and quality inspection tasks.",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "Product Launch"
       },
       {
         "company": "Tesla",
         "title": "Optimus Robot Achieves Autonomous Navigation in Factory",
         "summary": "Tesla showcased Optimus robots autonomously navigating and performing precision assembly in the Gigafactory.",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "Product Launch"
       },
       {
         "company": "Unitree",
         "title": "Unitree Releases G1 Pro Consumer Humanoid Robot",
         "summary": "Unitree launched the G1 Pro humanoid robot with dexterous hands and AI vision system.",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "Product Launch"
       },
       {
         "company": "Boston Dynamics",
         "title": "Electric Atlas Completes Factory Testing, Partners with Toyota",
         "summary": "Boston Dynamics' new electric Atlas completed testing at Toyota factories. Strategic partnership signed.",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "Partnership"
       },
       {
         "company": "Agility Robotics",
         "title": "Digit Robot Completes One Million Picks at Amazon",
         "summary": "Agility Robotics' Digit robot completed over 1 million product picks at Amazon fulfillment centers.",
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "tag": "Market Expansion"
       }
     ],
@@ -212,7 +212,7 @@
         "valuation": "$2.6B",
         "investors": "Microsoft, OpenAI, NVIDIA, Bezos",
         "summary": "Figure AI completed $675M Series B at $2.6B valuation.",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "company": "Skild AI",
@@ -221,7 +221,7 @@
         "valuation": "$1B",
         "investors": "Lightspeed, Coatue, Amazon",
         "summary": "Skild AI completed Series A, reaching unicorn status.",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "company": "Physical Intelligence",
@@ -230,7 +230,7 @@
         "valuation": "$400M",
         "investors": "Khosla Ventures, Lux Capital",
         "summary": "Physical Intelligence completed $70M seed funding.",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "company": "1X Technologies",
@@ -239,7 +239,7 @@
         "valuation": "$1B",
         "investors": "OpenAI, EQT Ventures",
         "summary": "1X Technologies completed Series B to advance NEO robot.",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "company": "Apptronik",
@@ -248,7 +248,7 @@
         "valuation": "$1.6B",
         "investors": "B Capital, Google Ventures",
         "summary": "Apptronik completed Series A to accelerate Apollo robot deployment.",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "tech": [
@@ -257,35 +257,35 @@
         "summary": "NVIDIA launched Project GR00T, a general foundation model designed for humanoid robots.",
         "company": "NVIDIA",
         "significance": "First general foundation model for humanoid robots",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "title": "Figure AI Demonstrates End-to-End Vision-Language-Action Model",
         "summary": "Figure AI demonstrated its VLA model generating joint control commands directly from camera input.",
         "company": "Figure AI",
         "significance": "End-to-end learning breakthrough",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "title": "Google DeepMind Releases RT-2 Large-Scale Robot Model",
         "summary": "RT-2 combines vision-language models with robot control for cross-task generalization.",
         "company": "Google DeepMind",
         "significance": "Unified vision-language-action architecture",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "title": "Stanford Releases Mobile ALOHA Low-Cost Teleoperation Platform",
         "summary": "Stanford released Mobile ALOHA at $32K cost for dual-arm mobile manipulation.",
         "company": "Stanford University",
         "significance": "Dramatically reducing embodied intelligence research costs",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "title": "Boston Dynamics Atlas Achieves Full-Body Dynamic Balance Control",
         "summary": "New electric Atlas uses RL-trained whole-body controller for running and jumping on uneven terrain.",
         "company": "Boston Dynamics",
         "significance": "Milestone in RL application for humanoid control",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ],
     "voices": [
@@ -294,45 +294,69 @@
         "title": "CEO, Tesla",
         "quote": "Humanoid robots will be the biggest product ever, far exceeding the car business.",
         "context": "Discussing Optimus at Tesla shareholder meeting",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "name": "Jensen Huang",
         "title": "CEO, NVIDIA",
         "quote": "The ChatGPT moment for Physical AI is coming. We are building full-stack infrastructure.",
         "context": "Launching Project GR00T at GTC 2026 keynote",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "name": "Brett Adcock",
         "title": "CEO, Figure AI",
         "quote": "Our goal is to deploy billions of humanoid robots in factories and homes worldwide.",
         "context": "At Figure AI Series B funding announcement",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "name": "Sam Altman",
         "title": "CEO, OpenAI",
         "quote": "Physical AI is the last piece of the AGI puzzle.",
         "context": "Discussing AI future at Davos World Economic Forum",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       {
         "name": "Demis Hassabis",
         "title": "CEO, Google DeepMind",
         "quote": "Embodied intelligence is one of the key paths to AGI.",
         "context": "At DeepMind robotics symposium",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       }
     ]
   },
   "raw_articles": [
     {
-      "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027 - Robotics Tomorrow",
-      "summary": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027Robotics Tomorrow",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcGJwb2gteGJWdGJwYkxSeEdFUmYxVHFoRVl5ZTJxNl9pWC10VThIME1uRGo5YVlMT016cXdvRGxlUENZM0VHeDc1LTVkVFlPVzg4OWZ1cTBkSzJRYmdaRkVVMkp6ejlEei1KRkYydlZVaGZXdU9oWnozcHhSREM3WjVLTUR3VW9aQVFLb3NaY0xDSlZvbWlyc1laX3psVm9hdlhzeXVpZ1NlNENRVFR0SGFaZXpSS2xMbWZGU1JEd1dQRTRNLVh4RERna3JrUV9tOHo1dl90MA?oc=5",
-      "date": "2026-12-16",
+      "title": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 Problems - Forbes",
+      "summary": "Physical AI Companies Have Raised $13.9 Billion In 2026, But There Are 3 ProblemsForbes",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOVhkWndzTGdKQTBCVUV4akI5VkNHYzhwMUFsTlJnN2ZnUXg0RFlvUHQ1Nno1M0hOdW9CR3FBTWR0VTRmX1o2QVdmWFpvenlmVTNTMXVISkh0a1JEeEJpOXIwMndZSXo5cEJTQV9JVE9hMkc0cnJyUjlmc3lmam0wcWFzV2h3SVpBeW5sLW9Rc1JSRm8yWC00RVd2N0VEaEJsTDVPcUFQMnkxRTJvQW56U2VpUXZXN3RWdW9vdDJ6VVl2ZXRDLU5xT2dpZlM?oc=5",
+      "date": "2026-12-18",
+      "source": "Forbes",
+      "category": "google_news"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "summary": "Embodied AI as the Next Major Evolution of Artificial IntelligenceRobotics Tomorrow",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "date": "2026-12-17",
       "source": "Robotics Tomorrow",
+      "category": "google_news"
+    },
+    {
+      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments - The Robot Report",
+      "summary": "Intel’s VP of robotics on how physical AI can move from demos to deploymentsThe Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORzVldDNuOU9HRGROSmp1MWNHZEQxMVFLRDFMVFdpUy1ZUmtIR3FibjZMWDdseHpxbEFwUk9BOFRlR1NEV0tCRzY4VXQyeVVVSmZQc21tbC1XNE9xZndNdncyTTRlMnNPZ25SN21EWXFqbW40Y01jMTBFT1VycVhLd05saDU3c2dqYXc?oc=5",
+      "date": "2026-12-17",
+      "source": "The Robot Report",
+      "category": "google_news"
+    },
+    {
+      "title": "Humanoid robots in the automotive industry - Roland Berger",
+      "summary": "Humanoid robots in the automotive industryRoland Berger",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaVNQbDlOcDg5OTMxTVdLc09zNWFydzNCZm13b05ybVdMbTJram1BM0R6RWtKc0REY2FUNk42NmpsV1pJeXVzbDFyUzBwbEh3cUgybHBpYXh0QmZvOVU5clh5UFZnNXZVeDZYRUpiUE5yOEp6c19aRVNsSFVEQ1J4RkdwVWV0djhOSFFjYkFYTEJrUTBB?oc=5",
+      "date": "2026-12-17",
+      "source": "Roland Berger",
       "category": "google_news"
     },
     {
@@ -344,11 +368,11 @@
       "category": "google_news"
     },
     {
-      "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics - Fortune",
-      "summary": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for roboticsFortune",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
-      "date": "2026-12-16",
-      "source": "Fortune",
+      "title": "Will a cuter robot get physical AI into homes faster? - TechCrunch",
+      "summary": "Will a cuter robot get physical AI into homes faster?TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTVfeFBpMHozSDZVbXhpal9KS3JVb0V6Wi1qbHJrUUxlaU91a2UxV1NCS1FzRURrWUFyRWhNWWM0M29DOVZqTEhVNXM2QTFmdnNjOFJON2lDZkxQN1ZCUlZDR0ZWMlZ4anNucWxpMFlmVm5kRGJ6OTJCYTZPUU1QWklfMXo3WHU5QWtHVWIwdWU?oc=5",
+      "date": "2026-12-15",
+      "source": "TechCrunch",
       "category": "google_news"
     },
     {
@@ -360,35 +384,51 @@
       "category": "google_news"
     },
     {
-      "title": "Will a cuter robot get physical AI into homes faster? - TechCrunch",
-      "summary": "Will a cuter robot get physical AI into homes faster?TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTVfeFBpMHozSDZVbXhpal9KS3JVb0V6Wi1qbHJrUUxlaU91a2UxV1NCS1FzRURrWUFyRWhNWWM0M29DOVZqTEhVNXM2QTFmdnNjOFJON2lDZkxQN1ZCUlZDR0ZWMlZ4anNucWxpMFlmVm5kRGJ6OTJCYTZPUU1QWklfMXo3WHU5QWtHVWIwdWU?oc=5",
-      "date": "2026-12-15",
-      "source": "TechCrunch",
+      "title": "Synapticon Focuses on North America – Driving Growth in Physical AI through US-Based Manager and Production Capabilities - Roastbrief US",
+      "summary": "Synapticon Focuses on North America – Driving Growth in Physical AI through US-Based Manager and Production CapabilitiesRoastbrief US",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOGVhUmFVNjlGdzI4dE84WUNDcGQ4QVB5Z3hKLTJrRG5ad3dicExEb2JXam1SVWR3el8xVk1UQ1NkRWUwZnROMWZrNUdicml2c1F0YXZoMlNvMlRpRVRrYng0SzBJOVEzOTZOclpUaE54MzNnR25aZFp3RDJlQ014bmg5bVlOdThKNUFTTGRmX21JX3ljZ080MjhUNzk0Ui05NUc2YU9rTjFxQ0hfR0ZQWGd2Y2JIVlp2cThpVEJKcGMwVWkza1d3TURWd1htOWF3TnM2NE43VFc?oc=5",
+      "date": "2026-12-17",
+      "source": "Roastbrief US",
       "category": "google_news"
     },
     {
-      "title": "Symbotic moves more than 2B cases as physical AI demand accelerates - The Robot Report",
-      "summary": "Symbotic moves more than 2B cases as physical AI demand acceleratesThe Robot Report",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDBjaWFMOXhQYUstbDBjQlJYamc3UFI2RjVKOHZ2VDV6enhOUzc3eDJJZy1FWkFyMEY1MV95NEVZbHlFb1R0aHpmTDBXUmhkNE5IcUduTHBLWHc3a2JBWlJXUTJ2aTNFU1FpSFBwUkxsd19PYmRnQy1Xd25BRGk0czF1M1lJcWV2TkE5Y3VtZVd5Nzk5ZFQ1dlJWV2k?oc=5",
+      "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI - Yahoo Finance",
+      "summary": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AIYahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNUZFaFhNT1VVYmdWeW8tUzNKZ3B3WUM1M0FEOTZtekkyTU5iX1c3dC1YR1VjN2JHR1liaDFYVTRIa3VrU0h0a01J?oc=5",
       "date": "2026-12-16",
-      "source": "The Robot Report",
-      "category": "google_news"
-    },
-    {
-      "title": "Humanoid Robots in Action: Live from KOID HUB in New York City - KraneShares",
-      "summary": "Humanoid Robots in Action: Live from KOID HUB in New York CityKraneShares",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWRPRGFkb3lUUFA3cElRVGlzZy1IM3g1ZG5wMW90NHdBblBWOHg3ZzFmVFgyZldmb2ZOWFAzYmc4d1NWWlcwZlF2eEtIQ1RYRERkNm1ZT3VINWpya05MSlpRNlFfcFFPYXA3cFVkMWU3MXVKNDdlZlVOYXkyUkhyaE1DVjllMWp3R0Q1ZzV5TWc2QmVBYjNWY3hSNA?oc=5",
-      "date": "2026-12-14",
-      "source": "KraneShares",
-      "category": "google_news"
-    },
-    {
-      "title": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance",
-      "summary": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry EventYahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWhaT09TbFRweUVnNms0dEtPLUJfZzBLVEI0RktuTWxEOG1GRGFaMjZfNXo3TnZBWVNIcDgyUzdvT1V4VjFZQlE5V3lpQXNxSVpQMmxjZnZNU3hkUUNXQmV4U1ZrVFU5UXVBdXU4VGRHbENwbU5PT21INGpyZThORlRCaWFFcEZoVmNJYmhPOTBsLVVXLVlhaXp4Q1RPbWRXXzByOGZJYUpvUVU5Vjh1TGZaVVIzQQ?oc=5",
-      "date": "2026-12-15",
       "source": "Yahoo Finance",
+      "category": "google_news"
+    },
+    {
+      "title": "Faraday Future Is Selling Its EV Business To Focus On 'Physical AI' - Engadget",
+      "summary": "Faraday Future Is Selling Its EV Business To Focus On 'Physical AI'Engadget",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd09uRDQ3RGVNODFHcFM2RXUxelZEM2tUM2lrdDBQMmdiSmhwOTIwMUZjRHd0aWhsSFprNlc2dkl2cVdibXVEbHNLdU1McTloZDdSc3VKLWpvODFRRVBSVnRkbHd5OEhhYklDa0dsZ3NFUnVlNFZTVEN4RzlqOVVlS25OVXRFSFdvOENaMjFhU01DR1J1QUtQTk9lTWJsUkZX?oc=5",
+      "date": "2026-12-17",
+      "source": "Engadget",
+      "category": "google_news"
+    },
+    {
+      "title": "From ‘bodies’ to ‘brains’: How Asia’s dense supply chains could capture the spoils of physical AI - Fortune",
+      "summary": "From ‘bodies’ to ‘brains’: How Asia’s dense supply chains could capture the spoils of physical AIFortune",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2U1dOY25nUVotcmcxR09nV2t6T0tIeDZZWG1VcklpbWdkX3BiRW9pYmpzMzd1NWwzRVZWWFYtVmh5d3NVN2dRSm53RUZ2QkxkOHkyeWk3OS16TE1mTzBTUUFaUTJpYVllN0U5U2YtVQ?oc=5",
+      "date": "2026-12-15",
+      "source": "Fortune",
+      "category": "google_news"
+    },
+    {
+      "title": "Mantis Robotics Adds Reflexes to Physical AI Robots: Certified Embedded Safety Now Available for Mobile Manipulators and Humanoids - AiThority",
+      "summary": "Mantis Robotics Adds Reflexes to Physical AI Robots: Certified Embedded Safety Now Available for Mobile Manipulators and HumanoidsAiThority",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkNST2hQbnZSSzBQQ0JOWjdLWENCUXlmS1VyUGJLdGhaUTBQSGNiTWdqZHNxTEJLcGFldUJPeG1wbzM2MWN4YWN1RndLMWZuVDNmM2hsVmxsTDJHTkN3cGxFRF9OOWg5YXZva2lyRUZuT19TRjBaVXdTME5TSjFWQzZpSmV0eEVrRXRWZmpNWHVib3BEZVdMY0hfcmkzR2dtSVdfQm5rdW84bEh3aXB5Q1BYRUxLYk5aM1RXaVZ6bFE5TVRfRWNtbHFRam16eFB3TmZNOEVNQmlITjc2UjJtVzZiZUYzSlRWMHFoYjE5ZW8?oc=5",
+      "date": "2026-12-17",
+      "source": "AiThority",
+      "category": "google_news"
+    },
+    {
+      "title": "Neura Robotics Plans 6,800-Square-Meter Physical AI Training Center in Stuttgart Region - AI Insider",
+      "summary": "Neura Robotics Plans 6,800-Square-Meter Physical AI Training Center in Stuttgart RegionAI Insider",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlZGanQ3MmlMTGN1bWJyaEVhYjRWRVJTS0hxUDA3U3ZkLVV0VG5LUTNPUnZjbDNIdXBWdUQzN2FPUkpyU1dWaU5LQUwtVkJXZHZnZmFJRzMyWENVY3p2Tkg1OGpUcU5DbWFZREFKY0RjR1h1S3ltbEU5bDJLNmdueTBoamkydi1OaDVPUVhrUURpN1djcExGREdUeGxPTW0zRDdnX1ktT0NGQzRkZFo4SXpLeWJhSThRN0Vwdk9rTXNpUQ?oc=5",
+      "date": "2026-12-17",
+      "source": "AI Insider",
       "category": "google_news"
     },
     {
@@ -400,6 +440,78 @@
       "category": "google_news"
     },
     {
+      "title": "Humanoid Robots in Action: Live from KOID HUB in New York City - KraneShares",
+      "summary": "Humanoid Robots in Action: Live from KOID HUB in New York CityKraneShares",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWRPRGFkb3lUUFA3cElRVGlzZy1IM3g1ZG5wMW90NHdBblBWOHg3ZzFmVFgyZldmb2ZOWFAzYmc4d1NWWlcwZlF2eEtIQ1RYRERkNm1ZT3VINWpya05MSlpRNlFfcFFPYXA3cFVkMWU3MXVKNDdlZlVOYXkyUkhyaE1DVjllMWp3R0Q1ZzV5TWc2QmVBYjNWY3hSNA?oc=5",
+      "date": "2026-12-14",
+      "source": "KraneShares",
+      "category": "google_news"
+    },
+    {
+      "title": "Berkshire Grey CEO discusses physical AI, European expansion - The Robot Report",
+      "summary": "Berkshire Grey CEO discusses physical AI, European expansionThe Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEtxMjdXQ1ZpS3VKUDdub3BVUkl5UGZwMldLZFRWck91QnpON25IdWJPMzE1RGFlQjNUb3c1T3NUd1NJSmhWc3V2OUpoZk9VSFZ4ZEtnbkl4YXVLZ2FZMHA1RHZuSkozZWxuOHM5Qy1kejEyWU52YXpnTk5qSnZ5ejZQQ1VsSkJpRnZOVDVFaVhYYy1mTFE?oc=5",
+      "date": "2026-12-17",
+      "source": "The Robot Report",
+      "category": "google_news"
+    },
+    {
+      "title": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027 - Robotics Tomorrow",
+      "summary": "Beyond the humanoid hype: Five ways physical AI will reshape the factory floor in 2027Robotics Tomorrow",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcGJwb2gteGJWdGJwYkxSeEdFUmYxVHFoRVl5ZTJxNl9pWC10VThIME1uRGo5YVlMT016cXdvRGxlUENZM0VHeDc1LTVkVFlPVzg4OWZ1cTBkSzJRYmdaRkVVMkp6ejlEei1KRkYydlZVaGZXdU9oWnozcHhSREM3WjVLTUR3VW9aQVFLb3NaY0xDSlZvbWlyc1laX3psVm9hdlhzeXVpZ1NlNENRVFR0SGFaZXpSS2xMbWZGU1JEd1dQRTRNLVh4RERna3JrUV9tOHo1dl90MA?oc=5",
+      "date": "2026-12-16",
+      "source": "Robotics Tomorrow",
+      "category": "google_news"
+    },
+    {
+      "title": "Symbotic moves more than 2B cases as physical AI demand accelerates - The Robot Report",
+      "summary": "Symbotic moves more than 2B cases as physical AI demand acceleratesThe Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDBjaWFMOXhQYUstbDBjQlJYamc3UFI2RjVKOHZ2VDV6enhOUzc3eDJJZy1FWkFyMEY1MV95NEVZbHlFb1R0aHpmTDBXUmhkNE5IcUduTHBLWHc3a2JBWlJXUTJ2aTNFU1FpSFBwUkxsd19PYmRnQy1Xd25BRGk0czF1M1lJcWV2TkE5Y3VtZVd5Nzk5ZFQ1dlJWV2k?oc=5",
+      "date": "2026-12-17",
+      "source": "The Robot Report",
+      "category": "google_news"
+    },
+    {
+      "title": "Physical AI in retail supply chains: From the dashboard to the warehouse floor - The Robot Report",
+      "summary": "Physical AI in retail supply chains: From the dashboard to the warehouse floorThe Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOC1qT2xNclR3MjgzbHJqQUxKNHltV2RFNGtRMG96NEZzeGZsd1l4eGRQU3JLZHdibHBTNlFTUWk2SWttakQtUjJ0MUJwQ3BGelJCTmZkODEtYXlPbWUwRC02WllEaEZ5U1k0WXFfdzVsOVR1N3dLVEdRUXdweG93VjVjNjVKZHRFeWVxbTRjbU9PaGNIaEM5N3FSQnQ?oc=5",
+      "date": "2026-12-17",
+      "source": "The Robot Report",
+      "category": "google_news"
+    },
+    {
+      "title": "Intel and SAP show physical AI and the autonomous warehouse in action - The Robot Report",
+      "summary": "Intel and SAP show physical AI and the autonomous warehouse in actionThe Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEZRQ1I3ZWNpd0lCVnRXWkpzOXRNMHU5b25yZ0lreUxsZDR5T0wyX0NKU0RCR0oxNWJDZXNFZUhqcGN6WDROVkdPZXo2cWNiQkVxc3FycFRzV19GanIyRUw1Y0R1ZXJBa3psbDdhT1AtUnNWT3ZDVmc0ZG03YUZ3Z2ZjTEhzUnJtbjVrR25ab3JOdDg?oc=5",
+      "date": "2026-12-17",
+      "source": "The Robot Report",
+      "category": "google_news"
+    },
+    {
+      "title": "SNU and LG Electronics Plan Physical AI Joint Research Center - Unite.AI",
+      "summary": "SNU and LG Electronics Plan Physical AI Joint Research CenterUnite.AI",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjh2TlBieHdjWE9mejFzZW9PZUE2RUlxMnlla2tIYmNhYUVjcl9GV0t4Q3hqaHBzZm1mUlRDdFl5M05ZTEgzWE9uQ3RUS3FtNWRkVDdXMlIzZnplUFhZQmRUV2pMZWJRZVJpQVk2ZzZ3RFRuRXFRR1pKUEw2Ti1qeU9YWlFqRE1Kd29r?oc=5",
+      "date": "2026-12-18",
+      "source": "Unite.AI",
+      "category": "google_news"
+    },
+    {
+      "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics - Fortune",
+      "summary": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for roboticsFortune",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
+      "date": "2026-12-16",
+      "source": "Fortune",
+      "category": "google_news"
+    },
+    {
+      "title": "Robot AI Hits 50% Progress on Near-Seven-Minute Tasks: Physical Intelligence π1 Up From 39 Seconds - Tech Times",
+      "summary": "Robot AI Hits 50% Progress on Near-Seven-Minute Tasks: Physical Intelligence π1 Up From 39 SecondsTech Times",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTXNpNW1TdzFaTTBUWVBuZERmV3NPM2dVaFF0c1lfQ1ZpQ3RJZ0k3VGloUlFrUWsya25GTDhLbTV2dXdJSGduaXBGdFQ5ZXQzdC1lTVptdzdiQlQ4S1RYVzdvaUYxdjNoeVFnaUdiRXZxNDRBdGo0dzBSWWdVM2ZkTThka3Z4OFVuVi1vSFJNSV9veXBjWEdQQ0o0bUlGTmZlS2tPRXR3cElTVUVaVDA4ejFzaFllR0QtWktHNGZKa2hVaXZaZy1sRFh1UTdqdUNnMzdVQW9B?oc=5",
+      "date": "2026-12-17",
+      "source": "Tech Times",
+      "category": "google_news"
+    },
+    {
       "title": "Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stage - Global Times",
       "summary": "Chinese robotics firms to showcase advances at CES 2027 as physical AI takes center stageGlobal Times",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhYmVieERaZmx0WEJQa0J2T0I1MGxPQUoxMC1oZmxBUUdZTHRVX0ZJRXhRb0tVcUFKOF94a1lIckp0V3NDcFFXVlpNUFJiNExsYkFna0lfX3BjOU5JLUdhX0NR?oc=5",
@@ -408,19 +520,27 @@
       "category": "google_news"
     },
     {
-      "title": "Bigwave Robotics to Supply Humanoid Robots for Samsung Heavy Industries’ Shipyard Operations - The National Law Review",
-      "summary": "Bigwave Robotics to Supply Humanoid Robots for Samsung Heavy Industries’ Shipyard OperationsThe National Law Review",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEd5aGtFako0X2ZvN29idmt5QXdnc0doNERBalU3OUZnQUdtczR0a2ZRdU9SWDJ2cUpMa19KVkRrcjlINnVXcUI2UHZGVHE0VENQTkJUNXM5WjlnMnp3TXRHdHYyY01YSmJ1WlUyMW5acDJ2M0pFcTZyQjctMUM1YmljX3RYTHJzTFhrekotYXhBMHFvZS01cHRmelc3TG1yRWczam1tcTVvOFpUZ0ZaQnhkTQ?oc=5",
+      "title": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance",
+      "summary": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry EventYahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWhaT09TbFRweUVnNms0dEtPLUJfZzBLVEI0RktuTWxEOG1GRGFaMjZfNXo3TnZBWVNIcDgyUzdvT1V4VjFZQlE5V3lpQXNxSVpQMmxjZnZNU3hkUUNXQmV4U1ZrVFU5UXVBdXU4VGRHbENwbU5PT21INGpyZThORlRCaWFFcEZoVmNJYmhPOTBsLVVXLVlhaXp4Q1RPbWRXXzByOGZJYUpvUVU5Vjh1TGZaVVIzQQ?oc=5",
       "date": "2026-12-15",
-      "source": "The National Law Review",
+      "source": "Yahoo Finance",
       "category": "google_news"
     },
     {
-      "title": "DNP signs MOU with humanoid robot startup ATOM to co-develop physical AI, robot materials, security - digitimes",
-      "summary": "DNP signs MOU with humanoid robot startup ATOM to co-develop physical AI, robot materials, securitydigitimes",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNckE4VHFPd2RwWXltWkdBeUZwdHJWUVN3UUxkTS1TYWZXX0xzbkloYlBwZ0t5NDBReDM1MzJUdlZRbUxfeUNheUhkZEdOaFdJaGp6RFF1a1dWUnluc3c3ZTBYTmtMZm8zS2ZxX0tMYWF6bWVqMkJhd1dQcVkxTVFGdXVSNlg3b2FiS3BwSGYzQzVKYi12cmpDa0xMUmJSd1hKd19Nb1ln?oc=5",
-      "date": "2026-12-16",
-      "source": "digitimes",
+      "title": "Bigwave Robotics to Supply Humanoid Robots for Samsung Heavy Industries’ Shipyard Operations - The Journal News | lohud.com",
+      "summary": "Bigwave Robotics to Supply Humanoid Robots for Samsung Heavy Industries’ Shipyard OperationsThe Journal News | lohud.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdkpMdWhoNTduemhqMnk2ZDdhOXpWbU9IN0hpMFZFMGlpcFRoa2pYdkpmdmQ0MGo0OVRvWW9CYXpZU3A1aXpteUkwVG1UZUdsNnNKeUc4aDZBX2RHTnRHRHpCbmNDWFBFbVdfRHNhYU0yUnI2aGJHNjY5Ri13UmhJaG42cEFfeDZqeEcxbkdDRlA5aEEwRENGclY4ZGRzeU55X2lCdV8xYnNOcEVfVUZFMUFrSGttSGxIRm5qS3JFakp4QTBhVF9ieGw3cU80elRCeGNDVlpDMlM?oc=5",
+      "date": "2026-12-15",
+      "source": "The Journal News | lohud.com",
+      "category": "google_news"
+    },
+    {
+      "title": "Seres' robotics brand AIROB unveils first consumer product Brio as 'all-around physical AI assistant' - CnEVPost",
+      "summary": "Seres' robotics brand AIROB unveils first consumer product Brio as 'all-around physical AI assistant'CnEVPost",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qbmYzOHhWTENJdXlOY2Z3bzQtQ3dQRmFVWldCREh6S19RNk5LUTRMa3NQaGh5YVVyVnhHMnA4YnlNelJfYWdyRTdpUHRlUUhuUUN4YmhkS0p1cnZXUlNBZWh2MklGSHpHQ2xrLTl5MVdUeVBJR0dwM1lHT1g?oc=5",
+      "date": "2026-12-17",
+      "source": "CnEVPost",
       "category": "google_news"
     },
     {
@@ -440,43 +560,11 @@
       "category": "google_news"
     },
     {
-      "title": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI - GlobeNewswire",
-      "summary": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AIGlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN2JzQzBQc01KcVRUS3pxSTNZc29aVWZQMHFlOW1rdjhqSVI5WTViTGZlVFU4M0wzd0dxSEtnSlpYRkhWOXBHcU1IbFc4TUVSOV9EVzRRQnJRa2VPenR2T3J1YkdONTBpLTVkUnhnT1ZKUWc4NURsXzV5YjdadjRRelczVU45c1pYcW1OaDVHTWhURXJNUEhhRmFEckVHdXg5R1N1dnRuX1J3dTEybHlsYjZ1Tk43aUt1bVhQSnhoRHNHUlQxOXhpMEpaQnluU1piS2tpbkR0cmplZkNNd3duRE5GU3A1RHZ2RGtv?oc=5",
-      "date": "2026-12-16",
-      "source": "GlobeNewswire",
-      "category": "google_news"
-    },
-    {
-      "title": "Physical AI Will Break the Robotics Automation Ceiling in 2027 - Design News",
-      "summary": "Physical AI Will Break the Robotics Automation Ceiling in 2027Design News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmRDVEkwdlFQV2VRSTlmZ0M2a0lVOFdQaUNZS0dEWlhwdmxPVV9QMGhnVVVfNkVKU1IxZnBDRFhLdWJPOEEydnR5YzVkMTRqV3BVbG4zM1JManRoY1c5dUVQc2VyRldMdFdxUmpoVmZTZnk0NXRsWUhTY0MzczB1V0pONTlRTWptbTJrbV9jOFdOOUFWX19zWE0wQU9fVU44N0E?oc=5",
-      "date": "2026-12-11",
-      "source": "Design News",
-      "category": "google_news"
-    },
-    {
-      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
-      "summary": "Embodied AI as the Next Major Evolution of Artificial IntelligenceRobotics Tomorrow",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
-      "date": "2026-12-15",
-      "source": "Robotics Tomorrow",
-      "category": "google_news"
-    },
-    {
-      "title": "From ‘bodies’ to ‘brains’: How Asia’s dense supply chains could capture the spoils of physical AI - Fortune",
-      "summary": "From ‘bodies’ to ‘brains’: How Asia’s dense supply chains could capture the spoils of physical AIFortune",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2U1dOY25nUVotcmcxR09nV2t6T0tIeDZZWG1VcklpbWdkX3BiRW9pYmpzMzd1NWwzRVZWWFYtVmh5d3NVN2dRSm53RUZ2QkxkOHkyeWk3OS16TE1mTzBTUUFaUTJpYVllN0U5U2YtVQ?oc=5",
-      "date": "2026-12-15",
-      "source": "Fortune",
-      "category": "google_news"
-    },
-    {
-      "title": "Berkshire Grey CEO discusses physical AI, European expansion - The Robot Report",
-      "summary": "Berkshire Grey CEO discusses physical AI, European expansionThe Robot Report",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEtxMjdXQ1ZpS3VKUDdub3BVUkl5UGZwMldLZFRWck91QnpON25IdWJPMzE1RGFlQjNUb3c1T3NUd1NJSmhWc3V2OUpoZk9VSFZ4ZEtnbkl4YXVLZ2FZMHA1RHZuSkozZWxuOHM5Qy1kejEyWU52YXpnTk5qSnZ5ejZQQ1VsSkJpRnZOVDVFaVhYYy1mTFE?oc=5",
-      "date": "2026-12-14",
-      "source": "The Robot Report",
+      "title": "LG, Seoul Nat'l University to jointly establish physical AI research center - Yonhap News Agency",
+      "summary": "LG, Seoul Nat'l University to jointly establish physical AI research centerYonhap News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPeVQ4MUNsUnVHV0VlSGJJaEF4R3k0cUc3ODVJYXMyYXBpM1RtZ1lnNzhmNnJYSHJxTk5fYlZ2dEZpa3pwN2F6MTdOV1h0Rm9EdHcycEpLZlFvUQ?oc=5",
+      "date": "2026-12-18",
+      "source": "Yonhap News Agency",
       "category": "google_news"
     },
     {
@@ -488,11 +576,11 @@
       "category": "google_news"
     },
     {
-      "title": "Analysis: China leads humanoid robot shipments, but startup failures signal a looming industry shakeout - digitimes",
-      "summary": "Analysis: China leads humanoid robot shipments, but startup failures signal a looming industry shakeoutdigitimes",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSzhfaXNZdkZUaDdfeHB3SHdHUzZmcjV2UUpMOFJVc0FRUFlHMnBDMHMzaUtFOUt5SzBiSnF5bnc1aGJzWWpxYlNtQW0ySUdST1NneU5IaEZqTFdhaFdESy1IbzgxZ0t1XzZIYWlOcHlBOTU1THJITG8xaHBldHZlSnpSR0VzYzdENzN3WldjZlRBc3dBNldV?oc=5",
-      "date": "2026-12-17",
-      "source": "digitimes",
+      "title": "Nvidia’s big bet on physical AI aims for safer robotaxis, humanoid robots - Ars Technica",
+      "summary": "Nvidia’s big bet on physical AI aims for safer robotaxis, humanoid robotsArs Technica",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFdGb2V6YWlNaUZ2Q0MzSzI1d3o5X0ZRa2xCckNpX3NnTk9pMnJWMTNwY1Z4STB0QTZaTFhCQVNnUjlFLXlNbUJOejJ1aEYtTVFlcE81QkJjbXdaQnIzVHdxZ3pQeEI5NGNXNE4wMzVuRjRpMC00cDlCUHRteWpyc2tidjRzSlFkaTJUakdIYnBGSGhsN3dZM2VXUGlOd1RzVEs3elhCS0NWSG8?oc=5",
+      "date": "2026-10-08",
+      "source": "Ars Technica",
       "category": "google_news"
     },
     {
@@ -504,22 +592,6 @@
       "category": "google_news"
     },
     {
-      "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots - Financial Times",
-      "summary": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robotsFinancial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjRTQXhCUl80eXlwcVA0NzVnWFFISk9ocTJlVHdtNXdubUZuV1lCOFJKNHAzMWRnSVJXVThpZ0hsTnZnUzJ3LURCbXJwRjFmTFlSYm1ZQ1lTaWtKd3hNeVBLbnZjUEYzd1BuaWQyb25MR0ZTMUVubURhWXVPZWJsSW9xNjM?oc=5",
-      "date": "2026-12-03",
-      "source": "Financial Times",
-      "category": "google_news"
-    },
-    {
-      "title": "LG To Showcase Physical AI Vision At CES 2027 - CES | Twice",
-      "summary": "LG To Showcase Physical AI Vision At CES 2027CES | Twice",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVGVmWXZKOGFYblViR0djSTlxUFhYek5feHJUbGhYSThkUjFzVjZUMWgxcVhCUC1pVG1QZllyQU1kMmpSNGZVODlVZ3I1Wkpla2kwZVVkN3RRWEJrQ3FNclVtMG9kVHpScE5hcHdpcElwNC1CZkhxMmd3WmNyMXVHMXJkWWM1OWc?oc=5",
-      "date": "2026-12-14",
-      "source": "CES | Twice",
-      "category": "google_news"
-    },
-    {
       "title": "Why Delta Doesn't Need Humanoid Robots for Physical AI - All-About-Industries",
       "summary": "Why Delta Doesn't Need Humanoid Robots for Physical AIAll-About-Industries",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmwxU1R0TmotOHNaX2RuTTRIT1hfM1VYR21fazdSb08xaGs0MGVMUHV0MlZhclhZRmtIS21mSVpmbkwzQzZiWFlZOGdYVkYtMGFJbEw1RUlIVXpRTnlxTTR5SUdPNDlzbkUyTFduV0hjV2VKd21JcEZGVHk3WnV2dEVGYXNZTEpseVlGNU5Dd3Z5dWN2N2NnTnU0VVBNSF92SEdSWGNFZmJwOXh5UGtjQVVfVjdNUVZMTlJXaElWaUlEVUZj?oc=5",
@@ -528,35 +600,27 @@
       "category": "google_news"
     },
     {
-      "title": "LG Electronics Becomes First Robot Maker to Secure Global Physical AI Safety Certification - Businesskorea",
-      "summary": "LG Electronics Becomes First Robot Maker to Secure Global Physical AI Safety CertificationBusinesskorea",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BZFhiYkRkT1NnMi1vTGExYWtxRVBsUldBQUhBZkdZRFVqaFJZRnRLbXpOXzhRam1zckhxZkcwWmxfeFVTUGF1OHpxbERnekJ0S3BxNlkwLXQ1bllYbnlzMGVKSGhFTmNMNjdia3VUWHNSa093?oc=5",
-      "date": "2026-12-14",
-      "source": "Businesskorea",
+      "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots - Financial Times",
+      "summary": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robotsFinancial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNjRTQXhCUl80eXlwcVA0NzVnWFFISk9ocTJlVHdtNXdubUZuV1lCOFJKNHAzMWRnSVJXVThpZ0hsTnZnUzJ3LURCbXJwRjFmTFlSYm1ZQ1lTaWtKd3hNeVBLbnZjUEYzd1BuaWQyb25MR0ZTMUVubURhWXVPZWJsSW9xNjM?oc=5",
+      "date": "2026-12-03",
+      "source": "Financial Times",
       "category": "google_news"
     },
     {
-      "title": "Japan's DNP Partners with Startup Atom on Domestically Made Humanoid Robots, Focusing on Exterior Components and Physical AI Data - BigGo Finance",
-      "summary": "Japan's DNP Partners with Startup Atom on Domestically Made Humanoid Robots, Focusing on Exterior Components and Physical AI DataBigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aNEllME5GZHUzVU1wSTJQV2VyR1paRkNNNExMLTJKYnZZM3RRdjFXZTZyZlBqdGJSSE1qTzdjYzNlU2hwdFJ5RTAxUTVDcEVtME1Icml2TDBtOWlMRDVQeU12OHowcEI3a2JYMFZPY19XeTJuV1E?oc=5",
-      "date": "2026-12-14",
-      "source": "BigGo Finance",
-      "category": "google_news"
-    },
-    {
-      "title": "DNP and ATOM Sign MOU for Japanese Humanoid Robot Development - Unite.AI",
-      "summary": "DNP and ATOM Sign MOU for Japanese Humanoid Robot DevelopmentUnite.AI",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcmNZck9HajFtZjdsb0NnUWgwbW1zdzJmbkVPaFV6czZvQXJhVFBTYno0RGxrdE1MblVKa2pvenhhUHdyandZazE1R01OWHNocDBoR19mTHQ1MjNaQkpEc01sUVE5MVprTmk0WmNTWkZEU0lkYVMxczhZZXlPSmswbU0wU2hYeUhVZ0dB?oc=5",
-      "date": "2026-12-14",
+      "title": "NEURA Robotics Plans Stuttgart Center for Industrial Robot Training - Unite.AI",
+      "summary": "NEURA Robotics Plans Stuttgart Center for Industrial Robot TrainingUnite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN1BKcmVPR3NoMFBJQ1BwTHBOZUlKc1BUMUNUUWRha2FGMG10dXctVjVwYmg1WDVkbElpbHRmTUlnbEU3ZGxvTERaM3ZWaTluYU12XzlpOVU4QXIwXzVoMG9qUmZrS1UwT2JabGZVQXpHYWp0dklJOFBRU3FxdDdvaGFpRDUxUVJFeE5oU1lqdjhkUm8?oc=5",
+      "date": "2026-12-17",
       "source": "Unite.AI",
       "category": "google_news"
     },
     {
-      "title": "Physical AI has an infrastructure problem - Fierce Network",
-      "summary": "Physical AI has an infrastructure problemFierce Network",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzBiOVZGYzhkUno4SmFaeGp1MEJQUWJGT09BdS1veGRSU3FmWndxa0tmM2VoYl9jVDBlUmVYMnJXSzdxWkJFZFhhOWVRcC0yVktmSlNmdENZSC10QjE0YXp6VFZnMXpJQ1RwcmpQejJJd05NZUxSMVB6RlkyNUltc29PcDk?oc=5",
-      "date": "2026-12-09",
-      "source": "Fierce Network",
+      "title": "Nearly 70% of humanoid robot shipments still go to research, demonstrations, and data collection - digitimes",
+      "summary": "Nearly 70% of humanoid robot shipments still go to research, demonstrations, and data collectiondigitimes",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW5QQ0FPVWM5dXVvU2w3R0pBTmpiYk1ZYTNkSlI4aFllTW9IZXNqYUdBZGlpN2dWZmpXdUdsRkI4UkhNeFFsaUZMRE4xOHl0bHlMNUtvOVBiaXFlT18wLTFzZURGRWJmRzVDNjV5cGJma3VQN1hhR0xOR3VQdnJSQ0NZN09qRTdlNHRCMGJOZENINmc?oc=5",
+      "date": "2026-12-17",
+      "source": "digitimes",
       "category": "google_news"
     },
     {
@@ -568,59 +632,35 @@
       "category": "google_news"
     },
     {
-      "title": "“LG Humanoid Brain Is Safe” ... World's First 'Physical AI' Certification - 매일경제",
-      "summary": "“LG Humanoid Brain Is Safe” ... World's First 'Physical AI' Certification매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mZnItejgwODFaWVZzdXBmWEFTQkduQXhRUDJQckZfZ1A2cWczX2RIandEaWhTcS1GMDhPcDBRUnZzZ1BTXzFRaUM4OVRZTkRnaXJR?oc=5",
+      "title": "Physical AI Theme Sweeps Greater China Stock Markets: China's Shoukai Shares Hits Fourth Straight Limit-Up, Galaxis Technology Jumps 15% - BigGo Finance",
+      "summary": "Physical AI Theme Sweeps Greater China Stock Markets: China's Shoukai Shares Hits Fourth Straight Limit-Up, Galaxis Technology Jumps 15%BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJVWRfdlRpeU8xNTlhNWZjRFdZNUcydHpUZGcyY2duaFpZc0hXYnMtb21YSGExREJQSjBtcFpSMWJtRmhmYXRSNlJ5Yll3NkFVT0JBM0hlaWtsRlcwTVpma1NWdlFwS0N5My1RbVBtSFhYbmNfREE?oc=5",
+      "date": "2026-12-17",
+      "source": "BigGo Finance",
+      "category": "google_news"
+    },
+    {
+      "title": "Physical AI has an infrastructure problem - Fierce Network",
+      "summary": "Physical AI has an infrastructure problemFierce Network",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzBiOVZGYzhkUno4SmFaeGp1MEJQUWJGT09BdS1veGRSU3FmWndxa0tmM2VoYl9jVDBlUmVYMnJXSzdxWkJFZFhhOWVRcC0yVktmSlNmdENZSC10QjE0YXp6VFZnMXpJQ1RwcmpQejJJd05NZUxSMVB6RlkyNUltc29PcDk?oc=5",
+      "date": "2026-12-09",
+      "source": "Fierce Network",
+      "category": "google_news"
+    },
+    {
+      "title": "LG To Showcase Physical AI Vision At CES 2027 - CES | Twice",
+      "summary": "LG To Showcase Physical AI Vision At CES 2027CES | Twice",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVGVmWXZKOGFYblViR0djSTlxUFhYek5feHJUbGhYSThkUjFzVjZUMWgxcVhCUC1pVG1QZllyQU1kMmpSNGZVODlVZ3I1Wkpla2kwZVVkN3RRWEJrQ3FNclVtMG9kVHpScE5hcHdpcElwNC1CZkhxMmd3WmNyMXVHMXJkWWM1OWc?oc=5",
       "date": "2026-12-14",
-      "source": "매일경제",
+      "source": "CES | Twice",
       "category": "google_news"
     },
     {
-      "title": "Nvidia’s big bet on physical AI aims for safer robotaxis, humanoid robots - Ars Technica",
-      "summary": "Nvidia’s big bet on physical AI aims for safer robotaxis, humanoid robotsArs Technica",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVFdGb2V6YWlNaUZ2Q0MzSzI1d3o5X0ZRa2xCckNpX3NnTk9pMnJWMTNwY1Z4STB0QTZaTFhCQVNnUjlFLXlNbUJOejJ1aEYtTVFlcE81QkJjbXdaQnIzVHdxZ3pQeEI5NGNXNE4wMzVuRjRpMC00cDlCUHRteWpyc2tidjRzSlFkaTJUakdIYnBGSGhsN3dZM2VXUGlOd1RzVEs3elhCS0NWSG8?oc=5",
-      "date": "2026-10-08",
-      "source": "Ars Technica",
-      "category": "google_news"
-    },
-    {
-      "title": "2027 predictions: The factory floor becomes physical AI’s most valuable training ground - Robotics & Automation News",
-      "summary": "2027 predictions: The factory floor becomes physical AI’s most valuable training groundRobotics & Automation News",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbUpnVTVuVktiNlRHTDVTNnJwcHRZeVEwdXVEenczZFdINXVvMUlDZnRmXzJSSjZoUTVuQ3daXzBySGpfWUdmUm1tcUFRNTRETV9Sci1ycktOd3NMRm5UN1RQOVVtTjA4WXpJT1doOHR1dEo0TjhfUHZtVUZKSER3UVBtSlJOdm5DRGx4dmYxVndWdHUwTDQxQmNDTlVXSU1ZbDhWd0ZqY0dCUGlKRzlLWm5JU2ZhWEhNMWg3eVp3WEx2UkhLam5aRGRNSU9wQTZnTmsxUUpLRFFhZw?oc=5",
-      "date": "2026-12-15",
-      "source": "Robotics & Automation News",
-      "category": "google_news"
-    },
-    {
-      "title": "Physical AI: Who will control the intelligence powering the world’s robots? - Intelligent CIO",
-      "summary": "Physical AI: Who will control the intelligence powering the world’s robots?Intelligent CIO",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWVtYnlVQll6MmhtVGJ3bS1SM29uYVZkLXFOMkdWZndpUlh4YjRTaXNyakFkaWZqemVDZHpONjBybW8zQUVVeUdGUklEcHZZWWg1NzhHZ1lzT0pfbWRYWkdtRlpKOEJHOENPYjJfc0ZTenVTcTMwSjVEb241VGFmajJBZVRjajZrdHE3V0pVcE9VTEVkeXZaNl9wTnVPdzVwRk13TmdNTWU2ZFpUNGxDZElRSC1ucG5JQjkzY0dlMkxqOVU2eExzMg?oc=5",
-      "date": "2026-11-30",
-      "source": "Intelligent CIO",
-      "category": "google_news"
-    },
-    {
-      "title": "How physical AI is transforming robotics across industries - Capgemini",
-      "summary": "How physical AI is transforming robotics across industriesCapgemini",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNnpuaFdZM0ZMeXlEdTJEWFl0VmRZR3NaanZHWmJuZnZ6ejdaSVdhb2pLNTBEQ3l6WDZDdVFCekMzdU9nVHFFejlFcFRmQktOUGxvTFhsaFdBMnBhbkRlcU8wQkZDNE4xZDNQUlV0UmdwS1NEZXVzOXpUS2hxX1JaUmhTZjZtLXJWc05Z?oc=5",
+      "title": "Physical AI Will Break the Robotics Automation Ceiling in 2027 - Design News",
+      "summary": "Physical AI Will Break the Robotics Automation Ceiling in 2027Design News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmRDVEkwdlFQV2VRSTlmZ0M2a0lVOFdQaUNZS0dEWlhwdmxPVV9QMGhnVVVfNkVKU1IxZnBDRFhLdWJPOEEydnR5YzVkMTRqV3BVbG4zM1JManRoY1c5dUVQc2VyRldMdFdxUmpoVmZTZnk0NXRsWUhTY0MzczB1V0pONTlRTWptbTJrbV9jOFdOOUFWX19zWE0wQU9fVU44N0E?oc=5",
       "date": "2026-12-11",
-      "source": "Capgemini",
-      "category": "google_news"
-    },
-    {
-      "title": "SERES Launches AIROB to Extend Vehicle Engineering Into Physical AI - Unite.AI",
-      "summary": "SERES Launches AIROB to Extend Vehicle Engineering Into Physical AIUnite.AI",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV01LUFN0LVV0TXdJeXU1bGpqNTdicV9jcDliUXVZWEw4cFZrV05xd2xMZUttZkhzSjFJWW1LcEVZbF9maTQ4aFRMUWxTOWwxUXJQaTJWYk9Xa19jdGMzVHlRYXd4ckJUelpGb2VlYUIzMktDaXNMWld5Y09jYi1TdWtYcW45MktNcmdOeFg4YVF5LXc?oc=5",
-      "date": "2026-12-14",
-      "source": "Unite.AI",
-      "category": "google_news"
-    },
-    {
-      "title": "Physical AI: How it works, business uses and risks - PwC",
-      "summary": "Physical AI: How it works, business uses and risksPwC",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWNfOTAxcERTaUFCZWN4T09vWnRqZTdueDJWM0V3dnlnRi1ud1YySnB4RXRsc1JIbVQwMXliOHNFbmRJQkg5U25tdWRVT210bFlOXzQ2Y1otVElELWc2Q2dUY1lVMmNXZklheEVUS194R1BrNF9Yc01kN3hsaS1OaFNJckM4SWZKWlJWUw?oc=5",
-      "date": "2026-11-13",
-      "source": "PwC",
+      "source": "Design News",
       "category": "google_news"
     },
     {
@@ -632,35 +672,35 @@
       "category": "google_news"
     },
     {
-      "title": "Siemens Advances Physical AI Trials For Supply Chain Flow - Supply Chain Digital",
-      "summary": "Siemens Advances Physical AI Trials For Supply Chain FlowSupply Chain Digital",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVZEamZKN21lSGh4Nk5tR1E1MjhNNkNRTlFXUmVoTGZJZ0NSajBfM3ppNmpxcm5MLUdDdndyQU56VUxJUVB2Ym9uX0RqN25MekpVcWE2b1JOcVo2Z25KSVJQbExWYVRyMy1qMDd4QjVEVlR6akNabDVzVjhNVHVYNk13RHNZa2p5Y2NKZXdJZDRLelhVMlVEZEYwUUQ1T1ZwLXNyRDYwVGNMd0dKRFRab3BNeXB3UUU?oc=5",
-      "date": "2026-12-01",
-      "source": "Supply Chain Digital",
+      "title": "Physical AI: How it works, business uses and risks - PwC",
+      "summary": "Physical AI: How it works, business uses and risksPwC",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWNfOTAxcERTaUFCZWN4T09vWnRqZTdueDJWM0V3dnlnRi1ud1YySnB4RXRsc1JIbVQwMXliOHNFbmRJQkg5U25tdWRVT210bFlOXzQ2Y1otVElELWc2Q2dUY1lVMmNXZklheEVUS194R1BrNF9Yc01kN3hsaS1OaFNJckM4SWZKWlJWUw?oc=5",
+      "date": "2026-11-13",
+      "source": "PwC",
       "category": "google_news"
     },
     {
-      "title": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It. - Barchart.com",
-      "summary": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.Barchart.com",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNURtWEFjaUY2dF81LU9KQVpOYVdXRURZQlZpZ0FMbC13eE5DNmZiUVIwN1l3T0ZvaTVwNnV4NExNTTl5S1dUdzZmWjFfUnQtNTlleE5hM2xGdlpOeFZoVHZzbm9weV9oVTVDNmxYTXhSR21MUmsyc3BaTmg0NDV6YUNJWmxkbkpKYmI1cU1PdXAxSFh6YzlyLUlVR3RIc3FJX2kwRVhwNklQS2NsN2RfdVFhN0JwOWY2WElIT0NlS3VsemxyVVhjSjVNZzA4Zm5VU2VOTF93cTVONFlaUUNWSVlMQ09iM0Rla2ROcVc5ZkpRM0dRZlZoZVZ2bw?oc=5",
-      "date": "2026-12-06",
-      "source": "Barchart.com",
+      "title": "SERES Launches AIROB to Extend Vehicle Engineering Into Physical AI - Unite.AI",
+      "summary": "SERES Launches AIROB to Extend Vehicle Engineering Into Physical AIUnite.AI",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV01LUFN0LVV0TXdJeXU1bGpqNTdicV9jcDliUXVZWEw4cFZrV05xd2xMZUttZkhzSjFJWW1LcEVZbF9maTQ4aFRMUWxTOWwxUXJQaTJWYk9Xa19jdGMzVHlRYXd4ckJUelpGb2VlYUIzMktDaXNMWld5Y09jYi1TdWtYcW45MktNcmdOeFg4YVF5LXc?oc=5",
+      "date": "2026-12-14",
+      "source": "Unite.AI",
       "category": "google_news"
     },
     {
-      "title": "Samsung's humanoid bet puts sensors in the hands of physical AI - Fierce Sensors",
-      "summary": "Samsung's humanoid bet puts sensors in the hands of physical AIFierce Sensors",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTRXUzV6bTNma0RNNjNWNWN0aU94cDI3NUwwWEhnSVJuaUJWLTlEQXpqTDdfQzZGQ3JKdDI5OXFra283TExBVVVoZXM2b2ZhQWNEVU9nZGt0clRfbnNjRmxxTlBnc2FZR253SjI0bzYxbUVpc2dXSU0wV0ZsUFJQV1YtMVJicm1rRHpmSUQzZnVDYmhwc0cwcXkzNkFVUQ?oc=5",
+      "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027 - GlobeNewswire",
+      "summary": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeEFieWJBTHo4d2FrSTQwdEtsMWNteWhBX056VEhseUlkd0xSVGNfSTZrdUFvdWVJV3ZrdjhraDR0b2oyUUV2djRhdDFOMl84S0xwdUFFMi1HUWF4MTREa0FybXlza1k1Vlp3Y2o2R0JvT2h0Mkc3dGE1MVVYRDN4bHh5TzhfWm4yemxrZlpDNXNySk5RMXo2RnRRRTJ3VHZpWnl2R0pjRzRQQ0c0bEthd1ZFaGRkUVFuaHUzbmhfSzZ3UklOa2k3dk5RMTRuUjhzNzh0QTMtbHUwd3BCNmxNTnNCQ0x4dw?oc=5",
+      "date": "2026-12-15",
+      "source": "GlobeNewswire",
+      "category": "google_news"
+    },
+    {
+      "title": "Physical AI: Who will control the intelligence powering the world’s robots? - Intelligent CIO",
+      "summary": "Physical AI: Who will control the intelligence powering the world’s robots?Intelligent CIO",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWVtYnlVQll6MmhtVGJ3bS1SM29uYVZkLXFOMkdWZndpUlh4YjRTaXNyakFkaWZqemVDZHpONjBybW8zQUVVeUdGUklEcHZZWWg1NzhHZ1lzT0pfbWRYWkdtRlpKOEJHOENPYjJfc0ZTenVTcTMwSjVEb241VGFmajJBZVRjajZrdHE3V0pVcE9VTEVkeXZaNl9wTnVPdzVwRk13TmdNTWU2ZFpUNGxDZElRSC1ucG5JQjkzY0dlMkxqOVU2eExzMg?oc=5",
       "date": "2026-11-30",
-      "source": "Fierce Sensors",
-      "category": "google_news"
-    },
-    {
-      "title": "GITEX GLOBAL 2026: Physical AI, Humanoid Robots and Autonomous Cities - News and Statistics - IndexBox",
-      "summary": "GITEX GLOBAL 2026: Physical AI, Humanoid Robots and Autonomous Cities - News and StatisticsIndexBox",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnFTSEZQSE9jdXB6d2lmTzF4WGR2bjRpaFo1V0Z0UDcyNTd5Qzlzc2U1OVZ3MTdFY0lpY3M0TzhYZl9RMndNUnJUMXNISVQxMlRmT1c2bTNmMkNLcmpFZExWRTZZSDJDZC1UQWplemJXaHZtdmJHOGlpNlIySXZTN1NRendKRWJoaUQ0UHhQc0ZRY2tlNFNFUURNMkYzWUJpSThfelY4dXNNeGMw?oc=5",
-      "date": "2026-12-13",
-      "source": "IndexBox",
+      "source": "Intelligent CIO",
       "category": "google_news"
     },
     {
@@ -672,59 +712,19 @@
       "category": "google_news"
     },
     {
-      "title": "Physical AI at AWS re:Invent 2026: the recap | Amazon Web Services - Amazon Web Services (AWS)",
-      "summary": "Physical AI at AWS re:Invent 2026: the recap | Amazon Web ServicesAmazon Web Services (AWS)",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGdCOEk3WmxRbkNjNG40MnNUZ0FaWmNUaUtiYVpaX2FLTi1INE9EQ2dzMnhLSzFwaTNfYlo3MU5uQThYVFJxRlVIeEhlbWRTb2piSzRFcG8tWm1GY1pjZk80dmhBNjhnQzRpb1dXYndRRXRnZmJXN2tid0VuaUt0N0dzRDJzZlJ3bUVUUQ?oc=5",
-      "date": "2026-12-08",
-      "source": "Amazon Web Services (AWS)",
+      "title": "Samsung's humanoid bet puts sensors in the hands of physical AI - Fierce Sensors",
+      "summary": "Samsung's humanoid bet puts sensors in the hands of physical AIFierce Sensors",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTRXUzV6bTNma0RNNjNWNWN0aU94cDI3NUwwWEhnSVJuaUJWLTlEQXpqTDdfQzZGQ3JKdDI5OXFra283TExBVVVoZXM2b2ZhQWNEVU9nZGt0clRfbnNjRmxxTlBnc2FZR253SjI0bzYxbUVpc2dXSU0wV0ZsUFJQV1YtMVJicm1rRHpmSUQzZnVDYmhwc0cwcXkzNkFVUQ?oc=5",
+      "date": "2026-11-30",
+      "source": "Fierce Sensors",
       "category": "google_news"
     },
     {
-      "title": "LG Electronics Wins World's First AI Safety Certification for Humanoid Robot Technology - 매일경제",
-      "summary": "LG Electronics Wins World's First AI Safety Certification for Humanoid Robot Technology매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SdVk2VDg1Qm44Zk1oV25obWZndVc1bHFnVDRpRjBjZmNmR2g0aGFURHhOQ3M2bE5YbXRyVWZDaUl6RVRyUjdja2cydzRSek5FLWtB?oc=5",
-      "date": "2026-12-14",
-      "source": "매일경제",
-      "category": "google_news"
-    },
-    {
-      "title": "Beyond Tesla Optimus: Wall Street Has a New Pure-Play Humanoid Robotics Stock - Coinpaper",
-      "summary": "Beyond Tesla Optimus: Wall Street Has a New Pure-Play Humanoid Robotics StockCoinpaper",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2M5QlZjTXRKVUxadFV6Nld4UjhmRWdHWTRjLW9YdFphUUw3ZjFOUzJRd0tRWDdpenB3TGVQN3RERW5PLU03bFhpeFM1MVNkS2RNeC1JSWZxdUFDalF4Z1JVekZSUkhpNWd3azdHZmNJNVFoU3dsZkFfeWdzbThTblBQaEdURTV3LU1aWWV4R0ptMkJLSkhEYnZQcHEwVjRlblR6bE54aw?oc=5",
-      "date": "2026-12-15",
-      "source": "Coinpaper",
-      "category": "google_news"
-    },
-    {
-      "title": "LG Electronics Secures Global Safety Certification for Physical AI Technology in Industrial Robots - Korea IT Times",
-      "summary": "LG Electronics Secures Global Safety Certification for Physical AI Technology in Industrial RobotsKorea IT Times",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ic3FvRVN5Tmt3emN1MXpWNFVFMUcybEktOG5aWUpPLWNrdmZackI4MHBPalFobDAtZ1hrd3lXQWdIbkJVbVNqOWM2TUZFOHNyQkpoU0pxTXhxZnpLSWxwNlFVa0FGWUhTLWgxbkoyRDI?oc=5",
-      "date": "2026-12-15",
-      "source": "Korea IT Times",
-      "category": "google_news"
-    },
-    {
-      "title": "[Shanghai Robot Report] Teaching Robots and People: Tianjin Bonus Robot's Strategy to Stand Apart - 뉴스톱",
-      "summary": "[Shanghai Robot Report] Teaching Robots and People: Tianjin Bonus Robot's Strategy to Stand Apart뉴스톱",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sanl6S3ExMlRCc0kxTjFWQU44M1VtRkJXeGFxV0NiOUxhWk5KR01uQzdjaEhhQTJCSnUxN016TjBtXzN3UTVucUNBcVl1M1JpdGd6WlZtR2c3Y0pUR1E?oc=5",
-      "date": "2026-12-16",
-      "source": "뉴스톱",
-      "category": "google_news"
-    },
-    {
-      "title": "Path Robotics Plans $150M Ohio Expansion, 750 New Jobs by 2031 - AI Insider",
-      "summary": "Path Robotics Plans $150M Ohio Expansion, 750 New Jobs by 2031AI Insider",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHZLOU5nMUNFcDBrOHVXeklWNDJIazV0Tk1XRnQ1a3lmcnZUVnFfOXhRUHFwNXRUQkFqRmhaV1U4STUtYndPU19YZmhQOVBodmZKLXFfTE5tazNlVzJEdG1YWG9RRGVzRldYb2ZwcURzcnFhQmRvVUhJRk9hN3g5NFF5bXFUb09LNlYtTEk1QmQ4SDhPNEprQXZnbnp5NVU?oc=5",
-      "date": "2026-12-15",
-      "source": "AI Insider",
-      "category": "google_news"
-    },
-    {
-      "title": "2036: Physical AI will become commonplace, if we allow it to be - Yahoo Tech",
-      "summary": "2036: Physical AI will become commonplace, if we allow it to beYahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObXl3ZnNKQ0RuZmlsYnc0N1pXM1VMeEhTMjlKOUYzODZqY2EyanYybjlJdG9zbXU1YWF3Y0pXZ1ZoUENxNURoaHVwNjZSeVBqVzRCQXdyT3NhX2txQVFLdVU1N2xFQ3pFcHFtMnJrM1psaV80ejEyQS1NUXAyZk4yZ1hTMGhSWWQ0TldBSEJzMXV1TVlwT0hua0JrbmZzQQ?oc=5",
-      "date": "2026-12-12",
-      "source": "Yahoo Tech",
+      "title": "Generative Bionics to launch Physical AI Data Factory in Italy - The Robot Report",
+      "summary": "Generative Bionics to launch Physical AI Data Factory in ItalyThe Robot Report",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSy1MS0dYWUt1MkVGZUh4WkFKREVGeVFDczlRNHo4ZDlVdzVVMjhINnBFWHU4VGI1d1p1NXAxcDJnU2JtendfUzI2WkJ2R3NQMzdnZUNkOWZPWWNWbUJlek42MG1xdXpQUGtZR09yLThYZDBSZndsXzEwb2J6amRpZjF1dk9GbHBLSC1XVk9tZUlrWGVzNFBGbE5B?oc=5",
+      "date": "2026-10-23",
+      "source": "The Robot Report",
       "category": "google_news"
     }
   ]
